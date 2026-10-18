@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif;
+
+  /* Deep blue — brand anchor (was navy/near-black) */
+  --color-navy-50:  #eff6ff;
+  --color-navy-100: #dbeafe;
+  --color-navy-200: #bfdbfe;
+  --color-navy-300: #93c5fd;
+  --color-navy-500: #3b82f6;
+  --color-navy-700: #1d4ed8;
+  --color-navy-900: #0c1f4a;
+  --color-navy-950: #0a1735;
+
+  /* Bright blue — signal colour */
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+
+  /* Sky accents (replaces amber) */
+  --color-accent-300: #7dd3fc;
+  --color-accent-400: #38bdf8; /* bright — use as text/icon on dark */
+  --color-accent-500: #0284c7; /* main — button fill, badges */
+  --color-accent-600: #0369a1; /* hover, text-on-light */
+  --color-accent-700: #075985;
+
+  /* Cool blue surface tints (was cream) */
+  --color-cream-50:  #f5f9ff;
+  --color-cream-100: #eaf3ff;
+  --color-cream-200: #dbe9fb;
+
+  --animate-marquee: marquee 60s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { @apply bg-cream-50 text-navy-900 font-sans; }
+  ::selection { background: var(--color-accent-500); color: #fff; }
+
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.025em; font-weight: 700; }
+  h1 { font-weight: 800; letter-spacing: -0.035em; }
+}
+
+@layer utilities {
+  .container-x { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 768px) { .container-x { padding-inline: 2rem; } }
+
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgba(12,31,74,.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(12,31,74,.055) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .grid-lines-dark {
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+  .rule-x { background: linear-gradient(to right, transparent, rgba(12,31,74,.12), transparent); height: 1px; }
+  .rule-x-dark { background: linear-gradient(to right, transparent, rgba(255,255,255,.14), transparent); height: 1px; }
+
+  .kicker {
+    font-size: .6875rem;
+    font-weight: 600;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  .tabular { font-variant-numeric: tabular-nums; }
+}
