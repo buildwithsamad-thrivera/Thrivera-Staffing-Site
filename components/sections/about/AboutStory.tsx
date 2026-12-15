@@ -1,22 +1,26 @@
+import Image from "next/image";
+import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
 
 export function AboutStory() {
   return (
-    <section className="bg-white py-20 md:py-28">
+    <section className="bg-surface-page py-20 md:py-24">
       <Container>
-        {/* Section headline */}
         <div className="max-w-3xl">
           <Kicker index="01" label="Who We Are" />
-          <h2 className="mt-5 text-3xl font-black leading-[1.1] tracking-tight text-navy-900 md:text-4xl">
-            Empowering Businesses Through People, Process &amp; Technology.
+          <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
+            Empowering Businesses Through{" "}
+            <span className="font-semibold text-navy-900">
+              People, Process &amp; Technology.
+            </span>
           </h2>
         </div>
 
-        <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="mt-12 grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Narrative */}
           <div className="order-2 lg:order-1 lg:col-span-7">
-            <div className="space-y-5 text-base leading-relaxed text-navy-900/70">
+            <div className="space-y-5 text-base leading-[1.65] text-ink-muted">
               <p>
                 Thrivera is a workforce solutions and HR services company established
                 in 2018, with a clear mission to help organizations build agile,
@@ -45,9 +49,8 @@ export function AboutStory() {
               </p>
             </div>
 
-            {/* Pull-quote for the closing statement */}
-            <blockquote className="mt-10 border-l-2 border-accent-500 pl-6">
-              <p className="text-xl font-bold leading-snug tracking-tight text-navy-900 md:text-2xl">
+            <blockquote className="mt-10 rounded-[16px] border-l-4 border-accent-500 bg-surface-warm p-6 md:p-8">
+              <p className="text-lg font-semibold leading-snug tracking-tight text-ink md:text-xl">
                 We go beyond traditional staffing by acting as a long-term workforce
                 partner, helping businesses scale efficiently, compliantly, and
                 confidently.
@@ -57,36 +60,40 @@ export function AboutStory() {
 
           {/* Image + badge */}
           <div className="order-1 lg:order-2 lg:col-span-5">
-            <div className="relative">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
-                <img
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
-                  alt="Thrivera workforce team collaborating"
-                  className="h-full w-full object-cover"
+            <div className="relative mx-auto max-w-md lg:max-w-none">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-border-default bg-surface-subtle card-shadow-md">
+                <Image
+                  src="/images/about-story.jpg"
+                  alt="Thrivera executive leadership workshop in Gurugram boardroom"
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/55 via-transparent to-transparent" />
+                <div
+                  className="absolute inset-0"
+                  style={{
+                    background:
+                      "linear-gradient(180deg, rgba(21,26,30,0) 45%, rgba(21,26,30,0.68) 100%)",
+                  }}
+                />
               </div>
 
-                {/* Since 2018 badge */}
-                <div className="absolute -left-4 top-8 hidden rounded-md bg-accent-500 px-3.5 py-2 shadow-lg md:block">
-                <p className="kicker text-[.5rem] text-white/70">Operating since</p>
-                <p className="text-sm font-black tabular text-white">2018</p>
-                </div>
+              <div className="absolute -left-4 top-8 hidden rounded-[16px] border border-white/15 bg-navy-900 px-4 py-2.5 text-white card-shadow-xs md:block">
+                <p className="kicker text-[10px] text-accent-300">Operating since</p>
+                <p className="mt-0.5 tabular text-base font-bold">2018</p>
+              </div>
 
-              {/* Bottom glass card */}
-              <div className="absolute inset-x-4 bottom-4 rounded-md bg-white p-4 shadow-xl">
-                <div className="flex items-center gap-3">
-                  <span className="grid h-9 w-9 place-items-center rounded-md bg-navy-900 text-white">
-                    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
-                      <path d="m9 12 2 2 4-4"/>
-                    </svg>
+              <div className="absolute inset-x-4 bottom-4 rounded-[16px] border border-border-subtle bg-white p-4 card-shadow-md">
+                <div className="flex items-center gap-3.5">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-navy-900 text-white">
+                    <Icon.Shield className="h-5 w-5" />
                   </span>
                   <div>
-                    <p className="text-xs font-bold text-navy-900">
+                    <p className="text-sm font-semibold text-ink">
                       Long-term workforce partner
                     </p>
-                    <p className="text-[10px] text-navy-900/60">
+                    <p className="text-xs text-ink-muted">
                       Compliant · Agile · Technology-led
                     </p>
                   </div>

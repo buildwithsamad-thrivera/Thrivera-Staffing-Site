@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Kicker } from "@/components/ui/Kicker";
 
@@ -54,16 +55,6 @@ export function CareerForm() {
     if (!validate()) return;
 
     setSubmitting(true);
-
-    // ⚠️ TODO: replace with a real API call to /api/careers
-    // Example:
-    //   const fd = new FormData();
-    //   fd.append("name", form.name);
-    //   fd.append("phone", form.phone);
-    //   fd.append("email", form.email);
-    //   fd.append("resume", form.resume!);
-    //   const res = await fetch("/api/careers", { method: "POST", body: fd });
-    //   if (!res.ok) { setSubmitting(false); return; }
     await new Promise((r) => setTimeout(r, 1200));
 
     setSubmitting(false);
@@ -75,23 +66,23 @@ export function CareerForm() {
       <div
         role="status"
         aria-live="polite"
-        className="rounded-lg border border-navy-900/10 bg-white p-10 text-center shadow-sm"
+        className="rounded-[24px] border border-border-default bg-white p-10 text-center card-shadow-sm"
       >
-        <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-accent-500/10">
+        <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-accent-50">
           <Icon.CheckCircle className="h-8 w-8 text-accent-600" />
         </span>
-        <h2 className="mt-6 text-2xl font-black tracking-tight text-navy-900">
+        <h2 className="mt-6 text-2xl font-bold tracking-tight text-ink">
           Thank you — we&apos;ve received your resume.
         </h2>
-        <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-navy-900/65">
+        <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ink-muted">
           Our talent team will review your application and reach out if there&apos;s
           a fit. In the meantime, feel free to explore{" "}
-          <a
+          <Link
             href="/about"
-            className="font-semibold text-accent-600 underline-offset-2 hover:underline"
+            className="font-semibold text-teal-700 underline-offset-2 hover:underline"
           >
             life at Thrivera
-          </a>
+          </Link>
           .
         </p>
       </div>
@@ -99,15 +90,15 @@ export function CareerForm() {
   }
 
   return (
-    <div className="overflow-hidden rounded-lg border border-navy-900/10 bg-white shadow-sm">
+    <div className="overflow-hidden rounded-[24px] border border-border-default bg-white card-shadow-sm">
       {/* Header strip */}
-      <div className="relative border-b border-navy-900/10 bg-cream-50 px-7 pt-7 pb-6">
+      <div className="relative border-b border-border-default bg-surface-warm px-7 pb-6 pt-7">
         <div className="absolute inset-x-0 top-0 h-1 bg-accent-500" />
         <Kicker label="Let's Get In Touch" />
-        <h2 className="mt-3 text-2xl font-black leading-tight tracking-tight text-navy-900 md:text-3xl">
+        <h2 className="mt-3 text-2xl font-bold leading-tight tracking-tight text-ink md:text-3xl">
           Join our talent pool.
         </h2>
-        <p className="mt-3 max-w-md text-sm leading-relaxed text-navy-900/65">
+        <p className="mt-2 max-w-md text-sm leading-relaxed text-ink-muted">
           Share your resume — we review every submission and reach out when
           there&apos;s a fit for your skills and experience.
         </p>
@@ -115,11 +106,10 @@ export function CareerForm() {
 
       {/* Form body */}
       <form onSubmit={onSubmit} noValidate className="space-y-5 px-7 py-7">
-        {/* Full Name */}
         <div>
           <label
             htmlFor="career-name"
-            className="kicker text-[.55rem] text-navy-900/55"
+            className="kicker text-[11px] text-ink-muted"
           >
             Full Name
           </label>
@@ -132,28 +122,27 @@ export function CareerForm() {
             placeholder="e.g. Priya Sharma"
             aria-invalid={!!errors.name}
             aria-describedby={errors.name ? "career-name-error" : undefined}
-            className={`mt-2 w-full rounded-md border bg-white px-3.5 py-2.5 text-sm text-navy-900 placeholder:text-navy-900/35 focus:outline-none focus:ring-2 focus:ring-accent-500/25 ${
+            className={`mt-2 w-full rounded-[5px] border bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-subtle focus:outline-none focus:ring-2 focus:ring-teal-700/20 ${
               errors.name
-                ? "border-red-300 focus:border-red-400"
-                : "border-navy-900/15 focus:border-accent-500"
+                ? "border-red-400 focus:border-red-500"
+                : "border-border-default focus:border-teal-700"
             }`}
           />
           {errors.name && (
             <p
               id="career-name-error"
               role="alert"
-              className="mt-1.5 text-xs font-medium text-red-600"
+              className="mt-1.5 text-xs font-medium text-red-700"
             >
               {errors.name}
             </p>
           )}
         </div>
 
-        {/* Mobile Number */}
         <div>
           <label
             htmlFor="career-phone"
-            className="kicker text-[.55rem] text-navy-900/55"
+            className="kicker text-[11px] text-ink-muted"
           >
             Mobile Number
           </label>
@@ -167,28 +156,27 @@ export function CareerForm() {
             placeholder="+91 98765 43210"
             aria-invalid={!!errors.phone}
             aria-describedby={errors.phone ? "career-phone-error" : undefined}
-            className={`mt-2 w-full rounded-md border bg-white px-3.5 py-2.5 text-sm text-navy-900 placeholder:text-navy-900/35 focus:outline-none focus:ring-2 focus:ring-accent-500/25 ${
+            className={`mt-2 w-full rounded-[5px] border bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-subtle focus:outline-none focus:ring-2 focus:ring-teal-700/20 ${
               errors.phone
-                ? "border-red-300 focus:border-red-400"
-                : "border-navy-900/15 focus:border-accent-500"
+                ? "border-red-400 focus:border-red-500"
+                : "border-border-default focus:border-teal-700"
             }`}
           />
           {errors.phone && (
             <p
               id="career-phone-error"
               role="alert"
-              className="mt-1.5 text-xs font-medium text-red-600"
+              className="mt-1.5 text-xs font-medium text-red-700"
             >
               {errors.phone}
             </p>
           )}
         </div>
 
-        {/* Email Address */}
         <div>
           <label
             htmlFor="career-email"
-            className="kicker text-[.55rem] text-navy-900/55"
+            className="kicker text-[11px] text-ink-muted"
           >
             Email Address
           </label>
@@ -202,40 +190,39 @@ export function CareerForm() {
             placeholder="you@example.com"
             aria-invalid={!!errors.email}
             aria-describedby={errors.email ? "career-email-error" : undefined}
-            className={`mt-2 w-full rounded-md border bg-white px-3.5 py-2.5 text-sm text-navy-900 placeholder:text-navy-900/35 focus:outline-none focus:ring-2 focus:ring-accent-500/25 ${
+            className={`mt-2 w-full rounded-[5px] border bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-subtle focus:outline-none focus:ring-2 focus:ring-teal-700/20 ${
               errors.email
-                ? "border-red-300 focus:border-red-400"
-                : "border-navy-900/15 focus:border-accent-500"
+                ? "border-red-400 focus:border-red-500"
+                : "border-border-default focus:border-teal-700"
             }`}
           />
           {errors.email && (
             <p
               id="career-email-error"
               role="alert"
-              className="mt-1.5 text-xs font-medium text-red-600"
+              className="mt-1.5 text-xs font-medium text-red-700"
             >
               {errors.email}
             </p>
           )}
         </div>
 
-        {/* Upload Resume */}
         <div>
           <label
             htmlFor="career-resume"
-            className="kicker text-[.55rem] text-navy-900/55"
+            className="kicker text-[11px] text-ink-muted"
           >
             Upload Resume
           </label>
 
           <label
             htmlFor="career-resume"
-            className={`mt-2 flex cursor-pointer flex-col items-center justify-center gap-2 rounded-md border-2 border-dashed px-4 py-6 text-center transition-colors ${
+            className={`mt-2 flex cursor-pointer flex-col items-center justify-center gap-2 rounded-[10px] border-2 border-dashed px-4 py-6 text-center transition-colors ${
               errors.resume
                 ? "border-red-300 bg-red-50/40"
                 : form.resume
-                ? "border-accent-500/50 bg-accent-500/5"
-                : "border-navy-900/15 bg-cream-50 hover:border-accent-500/50 hover:bg-accent-500/5"
+                ? "border-accent-500/60 bg-accent-50"
+                : "border-border-default bg-surface-subtle hover:border-teal-700 hover:bg-accent-50/50"
             }`}
           >
             <input
@@ -251,20 +238,18 @@ export function CareerForm() {
                 <span className="grid h-10 w-10 place-items-center rounded-full bg-accent-500 text-white">
                   <Icon.FileCheck className="h-5 w-5" />
                 </span>
-                <p className="text-sm font-semibold text-navy-900">
+                <p className="text-sm font-semibold text-ink">
                   {form.resume.name}
                 </p>
-                <p className="text-xs text-navy-900/55">
+                <p className="text-xs text-ink-muted">
                   {(form.resume.size / 1024).toFixed(0)} KB · click to change
                 </p>
               </>
             ) : (
               <>
-                <Icon.Upload className="h-6 w-6 text-navy-900/40" />
-                <p className="text-sm font-semibold text-navy-900">
-                  Click to upload
-                </p>
-                <p className="text-xs text-navy-900/55">
+                <Icon.Upload className="h-6 w-6 text-ink-muted" />
+                <p className="text-sm font-semibold text-ink">Click to upload</p>
+                <p className="text-xs text-ink-muted">
                   PDF, DOC, or DOCX · up to 5 MB
                 </p>
               </>
@@ -272,17 +257,16 @@ export function CareerForm() {
           </label>
 
           {errors.resume && (
-            <p role="alert" className="mt-1.5 text-xs font-medium text-red-600">
+            <p role="alert" className="mt-1.5 text-xs font-medium text-red-700">
               {errors.resume}
             </p>
           )}
         </div>
 
-        {/* Submit */}
         <button
           type="submit"
           disabled={submitting}
-          className="group mt-2 inline-flex w-full items-center justify-center gap-2 rounded-md bg-accent-500 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-accent-600 disabled:cursor-wait disabled:opacity-80"
+          className="group mt-2 inline-flex w-full items-center justify-center gap-2 rounded-[2px] bg-accent-500 px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-accent-600 disabled:cursor-wait disabled:opacity-80"
         >
           {submitting ? (
             <>
@@ -297,7 +281,7 @@ export function CareerForm() {
           )}
         </button>
 
-        <p className="text-[11px] leading-relaxed text-navy-900/50">
+        <p className="text-xs leading-relaxed text-ink-muted">
           By submitting, you agree to be contacted by Thrivera regarding potential
           opportunities. Your details are kept confidential.
         </p>

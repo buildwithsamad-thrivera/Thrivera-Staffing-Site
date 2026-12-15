@@ -4,17 +4,21 @@ export function Badge({
   className = "",
 }: {
   children: React.ReactNode;
-  variant?: "brand" | "dark" | "outline" | "accent";
+  variant?: "brand" | "dark" | "outline" | "accent" | "subtle";
   className?: string;
 }) {
   const styles = {
-    brand:   "bg-blue-50 text-blue-700 ring-1 ring-blue-100",
-    accent:  "bg-cyan-50 text-cyan-700 ring-1 ring-cyan-100",
-    dark:    "bg-white/10 text-white ring-1 ring-white/15",
-    outline: "bg-transparent text-slate-700 ring-1 ring-slate-200",
+    brand: "bg-navy-900 text-white",
+    accent: "bg-accent-50 text-accent-700 ring-1 ring-accent-500/20",
+    subtle: "bg-surface-subtle text-ink border border-border-default",
+    dark: "bg-white/10 text-white ring-1 ring-white/15",
+    outline: "bg-transparent text-ink-muted ring-1 ring-border-default",
   }[variant];
+
   return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide ${styles} ${className}`}>
+    <span
+      className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] ${styles} ${className}`}
+    >
       {children}
     </span>
   );

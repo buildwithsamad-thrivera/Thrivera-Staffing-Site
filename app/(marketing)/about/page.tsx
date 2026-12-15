@@ -17,7 +17,7 @@ export default function AboutPage() {
       <AboutHero />
       <AboutStory />
       <IndustriesServed />
-      <TeamSection />
+      {/* <TeamSection /> */}
       <HomeCTA />
     </>
   );

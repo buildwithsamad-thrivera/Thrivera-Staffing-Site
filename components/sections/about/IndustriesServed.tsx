@@ -15,32 +15,36 @@ const INDUSTRIES = [
 
 export function IndustriesServed() {
   return (
-    <section className="border-y border-navy-900/10 bg-cream-50 py-20 md:py-24">
+    <section
+      id="industries"
+      className="border-y border-border-default bg-surface-subtle py-20 md:py-24"
+    >
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <Kicker index="02" label="Industries Served" />
-            <h2 className="mt-5 text-3xl font-black leading-[1.1] tracking-tight text-navy-900 md:text-4xl">
-              Trusted across diverse industries.
+            <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
+              Trusted across{" "}
+              <span className="font-semibold text-navy-900">diverse industries.</span>
             </h2>
           </div>
-          <p className="text-sm leading-relaxed text-navy-900/60 lg:col-span-5">
+          <p className="text-sm leading-relaxed text-ink-muted lg:col-span-5 md:text-base">
             From high-volume retail and logistics to regulated BFSI and healthcare —
             our teams adapt to the compliance, culture, and operational realities of
             each sector.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-px overflow-hidden rounded-lg border border-navy-900/10 bg-navy-900/10 grid-cols-2 sm:grid-cols-3">
+        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3">
           {INDUSTRIES.map((ind, i) => (
             <div
               key={ind}
-              className="flex items-center gap-3 bg-white p-5 md:p-6"
+              className="flex items-center gap-3.5 rounded-[16px] border border-border-default bg-white p-5 card-shadow-sm md:p-6"
             >
-              <span className="tabular text-xs font-bold text-accent-500">
+              <span className="tabular text-xs font-bold text-accent-600">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <span className="text-sm font-bold tracking-tight text-navy-900 md:text-base">
+              <span className="text-sm font-semibold tracking-tight text-ink md:text-base">
                 {ind}
               </span>
             </div>
