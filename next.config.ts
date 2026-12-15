@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
    images: {
+    unoptimized: true,
     remotePatterns: [
       {
         hostname: "*",
