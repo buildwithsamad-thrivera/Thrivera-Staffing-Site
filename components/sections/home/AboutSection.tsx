@@ -1,49 +1,96 @@
+import Image from "next/image";
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 
 const PILLARS = [
-  { icon: Icon.Shield,     title: "Compliant",    desc: "Centralized compliance, legal panel, quarterly audits." },
-  { icon: Icon.Zap,        title: "Agile",        desc: "Flexible staffing models built for scale and speed." },
-  { icon: Icon.Smartphone, title: "Technology-led", desc: "Digital onboarding, in-house HRMS, self-service portals." },
+  {
+    icon: Icon.Shield,
+    title: "Compliant",
+    desc: "Centralized compliance, legal panel, quarterly audits.",
+  },
+  {
+    icon: Icon.Zap,
+    title: "Agile",
+    desc: "Flexible staffing models built for scale and speed.",
+  },
+  {
+    icon: Icon.Smartphone,
+    title: "Technology-led",
+    desc: "Digital onboarding, in-house HRMS, self-service portals.",
+  },
 ];
 
 export function AboutSection() {
   return (
-    <section className="relative bg-white py-20 md:py-28">
+    <section className="bg-surface-page py-20 md:py-24">
       <Container>
-        <div className="grid items-center gap-16 lg:grid-cols-12">
-          {/* Image */}
-          <div className="lg:col-span-5">
-            <div className="relative">
-              <div className="absolute -inset-3 -rotate-2 rounded-lg bg-cream-200" />
-              <div className="relative overflow-hidden rounded-lg">
-                <img
-                  src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80"
-                  alt="Thrivera team working with enterprise clients"
-                  className="aspect-[4/5] h-full w-full object-cover"
+        <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+          {/* Left — Layered Dual-Photo Editorial Showcase */}
+          <Reveal className="lg:col-span-6">
+            <div className="relative mx-auto max-w-lg pb-12 pr-4 sm:pr-10 lg:max-w-none">
+              <div className="absolute -left-3 -top-3 bottom-16 right-12 rounded-[28px] bg-surface-warm" />
+
+              {/* Primary portrait photo */}
+              <div className="relative aspect-[4/5] w-[86%] overflow-hidden rounded-[24px] border border-border-default bg-surface-subtle card-shadow-md">
+                <Image
+                  src="/images/about-team.jpg"
+                  alt="Thrivera HR operations specialists and hiring leads planning workforce deployment"
+                  fill
+                  loading="lazy"
+                  sizes="(max-width: 1024px) 85vw, 40vw"
+                  className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/40 via-transparent to-transparent" />
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-gradient-to-t from-[#151a1e]/45 via-transparent to-transparent"
+                />
               </div>
 
-              <div className="absolute -bottom-6 -right-6 rounded-lg border border-navy-900/10 bg-white p-5 shadow-xl">
-                <p className="kicker text-[.55rem] text-navy-900/50">Operating Since</p>
-                <p className="mt-1 text-3xl font-black tabular text-navy-900">2018</p>
-                <p className="text-[10px] text-navy-900/55">14+ enterprises</p>
+              {/* Overlapping secondary workplace photo */}
+              <div className="absolute bottom-0 right-0 w-[56%] overflow-hidden rounded-[24px] border-4 border-white bg-surface-subtle card-shadow-md">
+                <div className="relative aspect-[4/3]">
+                  <Image
+                    src="/images/about-operations.jpg"
+                    alt="Thrivera digital HR and compliance operations team reviewing client dashboards"
+                    fill
+                    loading="lazy"
+                    sizes="(max-width: 1024px) 55vw, 25vw"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* Floating compliance credential badge */}
+              <div className="absolute -right-1 top-8 rounded-[16px] border border-border-default bg-white px-4 py-3 card-shadow-md sm:right-2">
+                <div className="flex items-center gap-2.5">
+                  <span className="grid h-8 w-8 place-items-center rounded-[5px] bg-navy-900 text-white">
+                    <Icon.Shield className="h-4 w-4 text-accent-400" />
+                  </span>
+                  <div>
+                    <p className="kicker text-[10px] text-ink-muted">Since 2018</p>
+                    <p className="text-xs font-bold text-navy-900">Audit-Ready Compliance</p>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
+          </Reveal>
 
-          {/* Copy */}
-          <div className="lg:col-span-7">
-            <Kicker index="About" label="Thrivera" />
+          {/* Right — Editorial Narrative & Structured Pillars */}
+          <Reveal delay={80} className="lg:col-span-6">
+            <Kicker index="01" label="About Thrivera" />
 
-            <h2 className="mt-6 text-3xl font-black leading-[1.1] tracking-tight text-navy-900 md:text-4xl">
-              Powering businesses with agile, compliant &amp; technology-driven workforce solutions.
+            <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
+              Powering businesses with{" "}
+              <span className="font-semibold text-navy-900">
+                agile, compliant &amp; technology-driven
+              </span>{" "}
+              workforce solutions.
             </h2>
 
-            <div className="mt-6 space-y-4 text-base leading-relaxed text-navy-900/70">
+            <div className="mt-6 space-y-4 text-base leading-[1.65] text-ink-muted">
               <p>
                 Thrivera is a workforce solutions and HR services company helping organizations
                 build flexible, compliant, and high-performing teams across India. Since 2018,
@@ -57,15 +104,21 @@ export function AboutSection() {
               </p>
             </div>
 
-            {/* Three pillars */}
-            <div className="mt-8 grid gap-3 sm:grid-cols-3">
+            <div className="mt-8 space-y-3">
               {PILLARS.map((p) => {
                 const I = p.icon;
                 return (
-                  <div key={p.title} className="rounded-md border border-navy-900/10 bg-cream-50 p-4">
-                    <I className="h-5 w-5 text-accent-600" />
-                    <p className="mt-3 text-sm font-bold text-navy-900">{p.title}</p>
-                    <p className="mt-1 text-xs leading-relaxed text-navy-900/60">{p.desc}</p>
+                  <div
+                    key={p.title}
+                    className="flex items-start gap-4 rounded-[16px] border border-border-default bg-surface-warm p-4 transition-colors hover:bg-surface-subtle"
+                  >
+                    <span className="mt-0.5 grid h-10 w-10 shrink-0 place-items-center rounded-[10px] border border-border-subtle bg-white text-navy-900">
+                      <I className="h-4 w-4 text-accent-600" />
+                    </span>
+                    <div>
+                      <p className="text-sm font-bold text-ink">{p.title}</p>
+                      <p className="mt-0.5 text-xs leading-relaxed text-ink-muted">{p.desc}</p>
+                    </div>
                   </div>
                 );
               })}
@@ -73,10 +126,11 @@ export function AboutSection() {
 
             <div className="mt-8">
               <Button href="/about" variant="primary" size="lg">
-                Learn More <Icon.ArrowRight className="h-4 w-4" />
+                Learn More
+                <Icon.ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Button>
             </div>
-          </div>
+          </Reveal>
         </div>
       </Container>
     </section>

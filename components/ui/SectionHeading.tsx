@@ -22,11 +22,11 @@ export function SectionHeading({
           {eyebrow}
         </Badge>
       )}
-      <h2 className={`text-3xl md:text-4xl lg:text-[2.75rem] font-bold leading-[1.1] tracking-tight ${dark ? "text-white" : "text-slate-900"}`}>
+      <h2 className={`text-3xl md:text-4xl lg:text-[2.5rem] font-normal leading-[1.15] tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>
         {title}
       </h2>
       {description && (
-        <p className={`mt-5 text-lg leading-relaxed ${dark ? "text-blue-100/80" : "text-slate-600"}`}>
+        <p className={`mt-5 text-lg leading-relaxed ${dark ? "text-white/75" : "text-ink-muted"}`}>
           {description}
         </p>
       )}

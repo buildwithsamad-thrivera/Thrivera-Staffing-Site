@@ -1,102 +1,189 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
+import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
+
+const SERVICE_LINKS = [
+  { href: "/services/workforce-staffing", label: "Workforce Staffing" },
+  { href: "/services/permanent-hiring", label: "Permanent Hiring" },
+  { href: "/services/payroll-compliance", label: "Payroll & Compliance" },
+  { href: "/services/rpo-outsourcing", label: "RPO & Outsourcing" },
+  { href: "/services/digital-hr", label: "Digital HR & HRMS" },
+  { href: "/services/compliance-advisory", label: "Compliance Advisory" },
+];
+
+const INDUSTRY_LINKS = [
+  { href: "/about#industries", label: "Technology & IT" },
+  { href: "/about#industries", label: "Retail & E-commerce" },
+  { href: "/about#industries", label: "Manufacturing" },
+  { href: "/about#industries", label: "BFSI & Telecom" },
+  { href: "/about#industries", label: "Logistics & Aviation" },
+  { href: "/about#industries", label: "Healthcare" },
+];
+
+const COMPANY_LINKS = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About Us" },
+  { href: "/services", label: "All Services" },
+  { href: "/#case-studies", label: "Case Studies" },
+  { href: "/careers", label: "Careers" },
+  { href: "/contact", label: "Contact Us" },
+];
 
 export function Footer() {
-  return (
-    <footer className="relative overflow-hidden bg-navy-950 text-white/70">
-      <div className="absolute inset-0 grid-lines-dark opacity-60" />
+  const whatsappUrl = getWhatsAppUrl(
+    "Hi Thrivera team, I would like to connect regarding your staffing solutions."
+  );
 
-      <Container className="relative py-16">
+  return (
+    <footer className="border-t border-white/10 bg-surface-dark text-white/75">
+      <Container className="py-16 md:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
-          {/* Brand */}
+          {/* Brand column */}
           <div className="lg:col-span-4">
-            <Link href="/" className="flex items-center gap-2.5">
-              <span className="relative grid h-8 w-8 place-items-center rounded-md bg-white text-sm font-black text-navy-900">
-                T
-                <span className="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-sm bg-accent-500" />
-              </span>
-              <span className="text-base font-black tracking-tight text-white">THRIVERA</span>
+            <Link
+              href="/"
+              className="inline-block"
+              aria-label="Thrivera Staffing Services — Home"
+            >
+              <Image
+                src="/thrivera logo site.png"
+                alt="Thrivera — Succeeding Together"
+                width={190}
+                height={110}
+                className="h-14 w-auto object-contain"
+              />
             </Link>
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
-              Enterprise workforce solutions since 2011. Recruitment, staffing,
-              payroll and compliance — PAN India.
+            <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/65">
+              Enterprise workforce solutions since 2018. Recruitment, staffing,
+              payroll, and statutory compliance across India.
             </p>
-            <div className="mt-6 flex items-center gap-2">
-              {["in", "x", "fb"].map((s) => (
-                <a
-                  key={s}
-                  href="#"
-                  className="grid h-8 w-8 place-items-center rounded-md border border-white/10 text-[10px] font-bold uppercase tracking-wider text-white/60 transition-colors hover:border-accent-500 hover:text-accent-400"
-                >
-                  {s}
-                </a>
-              ))}
+            <div className="mt-6 flex flex-wrap items-center gap-2.5 text-xs text-white/65">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1.5">
+                <Icon.Shield className="h-3.5 w-3.5 text-accent-400" />
+                Gurugram HQ · PAN-India Delivery
+              </span>
             </div>
           </div>
 
-          {/* Sitemap */}
+          {/* Services */}
           <div className="lg:col-span-2">
-            <p className="kicker text-white/40">Services</p>
+            <p className="kicker text-[11px] text-white/50">Services</p>
             <ul className="mt-5 space-y-3 text-sm">
-              <li><Link href="/services/recruitment" className="hover:text-white">Recruitment</Link></li>
-              <li><Link href="/services/staffing-payroll" className="hover:text-white">Staffing & Payroll</Link></li>
-              <li><Link href="/services/sales-marketing" className="hover:text-white">Sales & Marketing</Link></li>
-              <li><Link href="/services/compliance" className="hover:text-white">Compliance</Link></li>
-              <li><Link href="/services/onboarding" className="hover:text-white">Onboarding</Link></li>
-              <li><Link href="/services/helpdesk" className="hover:text-white">Helpdesk</Link></li>
+              {SERVICE_LINKS.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="transition-colors hover:text-white"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
+          {/* Industries */}
           <div className="lg:col-span-2">
-            <p className="kicker text-white/40">Industries</p>
+            <p className="kicker text-[11px] text-white/50">Industries</p>
             <ul className="mt-5 space-y-3 text-sm">
-              <li><Link href="/industries/technology-durables" className="hover:text-white">Technology</Link></li>
-              <li><Link href="/industries/fmcg" className="hover:text-white">FMCG</Link></li>
-              <li><Link href="/industries/home-appliances-hvac" className="hover:text-white">HVAC</Link></li>
-              <li><Link href="/industries/automotive-mobility" className="hover:text-white">Automotive</Link></li>
-              <li><Link href="/industries/telecom-digital" className="hover:text-white">Telecom</Link></li>
-              <li><Link href="/industries/it-electronics" className="hover:text-white">IT & Electronics</Link></li>
+              {INDUSTRY_LINKS.map((item) => (
+                <li key={item.label}>
+                  <Link
+                    href={item.href}
+                    className="transition-colors hover:text-white"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
+          {/* Company */}
           <div className="lg:col-span-2">
-            <p className="kicker text-white/40">Company</p>
+            <p className="kicker text-[11px] text-white/50">Company</p>
             <ul className="mt-5 space-y-3 text-sm">
-              <li><Link href="/about" className="hover:text-white">About</Link></li>
-              <li><Link href="/process" className="hover:text-white">Process</Link></li>
-              <li><Link href="/compliance" className="hover:text-white">Compliance</Link></li>
-              <li><Link href="/case-studies" className="hover:text-white">Case Studies</Link></li>
-              <li><Link href="/insights" className="hover:text-white">Insights</Link></li>
-              <li><Link href="/careers" className="hover:text-white">Careers</Link></li>
+              {COMPANY_LINKS.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="transition-colors hover:text-white"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
+          {/* Contact */}
           <div className="lg:col-span-2">
-            <p className="kicker text-white/40">Contact</p>
+            <p className="kicker text-[11px] text-white/50">Contact</p>
             <ul className="mt-5 space-y-4 text-sm">
               <li className="flex gap-2.5">
-                <Icon.Building className="mt-0.5 h-4 w-4 flex-shrink-0 text-accent-400" />
-                <span>1701, Tower-1, Sec-74A, DLF Corporate Greens, Gurugram 122004</span>
+                <Icon.Building className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
+                <span>
+                  {HQ_ADDRESS.suite}, {HQ_ADDRESS.building},{" "}
+                  {HQ_ADDRESS.cityLine}
+                </span>
               </li>
               <li className="flex gap-2.5">
-                <Icon.Smartphone className="mt-0.5 h-4 w-4 flex-shrink-0 text-accent-400" />
-                <a href="tel:+919899520000" className="hover:text-white">+91 98995 20000</a>
+                <Icon.Smartphone className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
+                <a
+                  href={HQ_ADDRESS.phoneHref}
+                  className="transition-colors hover:text-white"
+                >
+                  {HQ_ADDRESS.phoneDisplay}
+                </a>
               </li>
               <li className="flex gap-2.5">
-                <Icon.Globe className="mt-0.5 h-4 w-4 flex-shrink-0 text-accent-400" />
-                <a href="mailto:ashesh@thrivera.in" className="hover:text-white">ashesh@thrivera.in</a>
+                <Icon.MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-white"
+                >
+                  {WHATSAPP_DISPLAY}
+                </a>
+              </li>
+              <li className="flex gap-2.5">
+                <Icon.Mail className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
+                <a
+                  href={`mailto:${HQ_ADDRESS.email}`}
+                  className="transition-colors hover:text-white"
+                >
+                  {HQ_ADDRESS.email}
+                </a>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/40 md:flex-row">
-          <p>© 2025 Thrivera Staffing Services Pvt. Ltd. All rights reserved.</p>
-          <div className="flex items-center gap-5">
-            <Link href="/privacy" className="hover:text-white">Privacy</Link>
-            <Link href="/terms" className="hover:text-white">Terms</Link>
-            <span className="flex items-center gap-1.5"><Icon.Lock className="h-3 w-3" /> Secure</span>
+        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/50 md:flex-row">
+          <p>
+            © {process.env.BUILD_YEAR ?? "2026"} Thrivera Staffing Services Pvt.
+            Ltd. All rights reserved.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-5">
+            <Link href="/privacy" className="transition-colors hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-white">
+              Terms of Use
+            </Link>
+            <Link href="/#faq" className="transition-colors hover:text-white">
+              FAQs
+            </Link>
+            <Link href="/contact" className="transition-colors hover:text-white">
+              Request Proposal
+            </Link>
+            <span className="flex items-center gap-1.5 text-white/65">
+              <Icon.Lock className="h-3 w-3 text-accent-400" /> Enterprise
+              Confidential
+            </span>
           </div>
         </div>
       </Container>

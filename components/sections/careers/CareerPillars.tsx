@@ -1,6 +1,7 @@
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
+import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 
 const PILLARS = [
   {
@@ -28,46 +29,47 @@ const PILLARS = [
 
 export function CareerPillars() {
   return (
-    <section className="bg-white py-20 md:py-28">
+    <section className="bg-surface-page py-20 md:py-24">
       <Container>
-        <div className="max-w-3xl">
+        <Reveal className="max-w-3xl">
           <Kicker index="02" label="Opportunities" />
-          <h2 className="mt-5 text-3xl font-black leading-[1.1] tracking-tight text-navy-900 md:text-4xl">
-            Opportunities That Help You Learn, Grow &amp; Succeed.
+          <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
+            Opportunities That Help You{" "}
+            <span className="font-semibold text-navy-900">
+              Learn, Grow &amp; Succeed.
+            </span>
           </h2>
-        </div>
+        </Reveal>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <StaggerGroup className="mt-12 grid gap-6 md:grid-cols-3">
           {PILLARS.map((p) => {
             const I = p.icon;
             return (
-              <div
-                key={p.n}
-                className="group relative flex flex-col overflow-hidden rounded-lg border border-navy-900/10 bg-cream-50 p-7 transition-all hover:-translate-y-1 hover:border-navy-900/20 hover:shadow-lift"
-              >
-                {/* Sky top accent bar */}
-                <div className="absolute inset-x-0 top-0 h-1 bg-accent-500" />
+              <StaggerItem key={p.n} className="flex">
+                <div className="relative flex w-full flex-col overflow-hidden rounded-[24px] border border-border-default bg-surface-subtle p-7 card-shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-navy-900/30 hover:bg-white hover:card-shadow-md md:p-8">
+                  <div className="absolute inset-x-0 top-0 h-1 bg-accent-500" />
 
-                <div className="flex items-start justify-between">
-                  <span className="grid h-12 w-12 place-items-center rounded-md bg-navy-900 text-white">
-                    <I className="h-5 w-5" />
-                  </span>
-                  <span className="tabular text-xs font-bold text-navy-900/30">
-                    {p.n}
-                  </span>
+                  <div className="flex items-start justify-between">
+                    <span className="grid h-12 w-12 place-items-center rounded-[10px] bg-navy-900 text-white">
+                      <I className="h-5 w-5" />
+                    </span>
+                    <span className="tabular text-xs font-bold text-ink-subtle">
+                      {p.n}
+                    </span>
+                  </div>
+
+                  <p className="mt-6 kicker text-[11px] text-accent-600">{p.label}</p>
+                  <h3 className="mt-2 text-lg font-semibold leading-snug tracking-tight text-ink">
+                    {p.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+                    {p.desc}
+                  </p>
                 </div>
-
-                <p className="mt-6 kicker text-accent-600">{p.label}</p>
-                <h3 className="mt-2 text-lg font-bold leading-snug tracking-tight text-navy-900">
-                  {p.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-navy-900/65">
-                  {p.desc}
-                </p>
-              </div>
+              </StaggerItem>
             );
           })}
-        </div>
+        </StaggerGroup>
       </Container>
     </section>
   );
