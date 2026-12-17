@@ -25,7 +25,7 @@ export const STATS = [
 
 export const SERVICES = [
   { icon: Icon.Users,      title: "Recruitment Solutions",   desc: "End-to-end recruitment for large enterprises, SMBs, channel partners, B2C and retail — delivering qualified leads and sales closure across sectors.", tag: "Talent" },
-  { icon: Icon.Briefcase,  title: "Staffing & Payroll",      desc: "Managed staffing programs with 100% statutory compliance, payroll processing, statutory dues, and full & final settlements within TAT.", tag: "Managed" },
+  { icon: Icon.Briefcase,  title: "Staffing & Payroll",      desc: "Managed staffing programs with end-to-end statutory governance, payroll processing, statutory dues, and full & final settlements within TAT.", tag: "Managed" },
   { icon: Icon.Target,     title: "Sales & Marketing",       desc: "Field sales, tele-services, trade marketing, channel activation, BTL events, and retail audits to drive measurable business growth.", tag: "Growth" },
   { icon: Icon.FileCheck,  title: "Payroll & Compliance",    desc: "Robust legal framework with a centralized compliance department. Online pay slips, Form 16, and timely statutory reporting.", tag: "Trust" },
   { icon: Icon.Smartphone, title: "Digital Onboarding",      desc: "Paperless, OTP-verified onboarding with Aadhaar/PAN validation, UAN-linked document upload, and auto-mailer offer letters.", tag: "Digital" },
@@ -72,7 +72,7 @@ export const COMPLIANCE_ACTS = [
 ];
 
 export const COMPLIANCE_OUTCOMES = [
-  { icon: Icon.Shield,     text: "100% Statutory Compliance" },
+  { icon: Icon.Shield,     text: "Audit-Ready Compliance" },
   { icon: Icon.TrendingUp, text: "Reduced Risk Exposure" },
   { icon: Icon.FileCheck,  text: "Timely Updates & Reporting" },
   { icon: Icon.Users,      text: "Stronger Governance" },
@@ -96,7 +96,7 @@ export const END_TO_END_STAFFING = [
 
 export const DIGITAL_FEATURES = [
   { icon: Icon.Shield,     title: "100% Digital Assistance",    desc: "End-to-end digital support through self-service portal." },
-  { icon: Icon.Clock,      title: "Accurate & Timely Processing", desc: "Defined-date salary with 100% accuracy and compliance." },
+  { icon: Icon.Clock,      title: "Accurate & Timely Processing", desc: "Defined-date salary with audit-ready accuracy and compliance." },
   { icon: Icon.FileText,   title: "Documents at Fingertips",    desc: "Salary slips, Form-16, joining letters, all compliance docs." },
   { icon: Icon.CreditCard, title: "ESIC Medical Card",          desc: "ESIC medical card available directly on the employee portal." },
   { icon: Icon.Smartphone, title: "Automated Communication",    desc: "Offer and appointment letters via auto-mailer." },
@@ -131,7 +131,7 @@ export const CLIENT_STRUCTURE = ["Associate", "Branch Manager", "Regional Head",
 
 export const TESTIMONIALS = [
   { quote: "Thrivera transformed our pan-India field-force operations. Their 1:3 sourcing ratio and TAT discipline are unmatched.", name: "Operations Director", company: "Leading HVAC Brand" },
-  { quote: "100% statutory compliance with zero escalations. The ESS portal alone saved our HR team hundreds of hours.", name: "Head of HR", company: "FMCG Major" },
+  { quote: "Audit-ready statutory compliance with zero escalations. The ESS portal alone saved our HR team hundreds of hours.", name: "Head of HR", company: "FMCG Major" },
   { quote: "From hiring to payroll to F&F — a single accountable partner. Extremely rare in the staffing industry.", name: "VP Sales", company: "Telecom Enterprise" },
 ];
 

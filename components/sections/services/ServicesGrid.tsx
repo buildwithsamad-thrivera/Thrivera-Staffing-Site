@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
+import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 
 const SERVICES = [
   {
@@ -53,49 +54,50 @@ export function ServicesGrid() {
   return (
     <section className="bg-surface-page py-20 md:py-24">
       <Container>
-        <div className="max-w-3xl">
+        <Reveal className="max-w-3xl">
           <Kicker index="02" label="Service Catalogue" />
           <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
             End-to-End{" "}
             <span className="font-semibold text-navy-900">Workforce &amp; HR Solutions.</span>
           </h2>
-        </div>
+        </Reveal>
 
         {/* 6 delivery services */}
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <StaggerGroup className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => {
             const I = s.icon;
             return (
-              <Link
-                key={s.slug}
-                href={`/services/${s.slug}`}
-                className="group flex flex-col rounded-[24px] border border-border-default bg-surface-subtle p-7 transition-all duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] hover:-translate-y-1 hover:border-navy-900/30 hover:bg-white hover:card-shadow-md md:p-8"
-              >
-                <div className="flex items-start justify-between">
-                  <span className="grid h-11 w-11 place-items-center rounded-[10px] bg-navy-900 text-white transition-colors group-hover:bg-accent-500">
-                    <I className="h-5 w-5" />
-                  </span>
-                  <span className="tabular text-xs font-bold text-ink-subtle">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                </div>
-                <h3 className="mt-6 text-lg font-semibold leading-snug tracking-tight text-ink">
-                  {s.title}
-                </h3>
-                <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
-                  {s.desc}
-                </p>
-                <div className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 transition-colors group-hover:text-navy-900">
-                  Learn more
-                  <Icon.ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                </div>
-              </Link>
+              <StaggerItem key={s.slug} className="flex">
+                <Link
+                  href={`/services/${s.slug}`}
+                  className="group flex w-full flex-col rounded-[24px] border border-border-default bg-surface-subtle p-7 transition-all duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] hover:-translate-y-1 hover:border-navy-900/30 hover:bg-white hover:card-shadow-md md:p-8"
+                >
+                  <div className="flex items-start justify-between">
+                    <span className="grid h-11 w-11 place-items-center rounded-[10px] bg-navy-900 text-white transition-colors group-hover:bg-accent-500">
+                      <I className="h-5 w-5" />
+                    </span>
+                    <span className="tabular text-xs font-bold text-ink-subtle">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+                  <h3 className="mt-6 text-lg font-semibold leading-snug tracking-tight text-ink">
+                    {s.title}
+                  </h3>
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
+                    {s.desc}
+                  </p>
+                  <div className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 transition-colors group-hover:text-navy-900">
+                    Learn more
+                    <Icon.ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                  </div>
+                </Link>
+              </StaggerItem>
             );
           })}
-        </div>
+        </StaggerGroup>
 
         {/* Featured 7th service — Advisory layer */}
-        <div className="mt-8">
+        <Reveal className="mt-8">
           <Link
             href={`/services/${FEATURED.slug}`}
             className="group flex flex-col items-start gap-6 rounded-[24px] border border-white/10 bg-surface-dark p-8 text-white card-shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-navy-950 md:flex-row md:items-center md:gap-10 md:p-10"
@@ -120,7 +122,7 @@ export function ServicesGrid() {
               <Icon.ArrowRight className="h-4 w-4" />
             </div>
           </Link>
-        </div>
+        </Reveal>
       </Container>
     </section>
   );

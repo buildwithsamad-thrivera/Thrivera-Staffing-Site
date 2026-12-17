@@ -6,6 +6,11 @@ import { ServiceDetailBody } from "@/components/sections/services/ServiceDetailB
 import { ServiceOutcomes } from "@/components/sections/services/ServiceOutcomes";
 import { ServiceRelated } from "@/components/sections/services/ServiceRelated";
 import { HomeCTA } from "@/components/sections/home/HomeCTA";
+import {
+  buildBreadcrumbJsonLd,
+  buildServiceJsonLd,
+  JsonLd,
+} from "@/components/seo/JsonLd";
 
 export async function generateStaticParams() {
   return SERVICES.map((s) => ({ slug: s.slug }));
@@ -18,10 +23,21 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const service = getService(slug);
-  if (!service) return { title: "Service not found" };
+  if (!service) return { title: "Service Not Found" };
   return {
     title: service.title,
     description: service.description,
+    alternates: { canonical: `/services/${service.slug}` },
+    openGraph: {
+      title: `${service.title} | Thrivera Staffing Services`,
+      description: service.description,
+      url: `/services/${service.slug}`,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.title} | Thrivera Staffing Services`,
+      description: service.description,
+    },
   };
 }
 
@@ -40,6 +56,14 @@ export default async function ServiceDetailPage({
 
   return (
     <>
+      <JsonLd data={buildServiceJsonLd(service)} />
+      <JsonLd
+        data={buildBreadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+          { name: service.title, path: `/services/${service.slug}` },
+        ])}
+      />
       <ServiceDetailHero service={service} />
       <ServiceDetailBody service={service} />
       <ServiceOutcomes service={service} />

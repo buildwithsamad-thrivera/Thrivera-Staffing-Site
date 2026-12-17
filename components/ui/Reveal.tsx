@@ -1,10 +1,13 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+
+import { motion } from "motion/react";
+
+const EASE_ENTERPRISE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 export function Reveal({
   children,
   delay = 0,
-  y = 24,
+  y = 20,
   className = "",
 }: {
   children: React.ReactNode;
@@ -12,37 +15,77 @@ export function Reveal({
   y?: number;
   className?: string;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [shown, setShown] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          setShown(true);
-          io.disconnect();
-        }
-      },
-      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
-    );
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
-
   return (
-    <div
-      ref={ref}
-      className={className}
-      style={{
-        opacity: shown ? 1 : 0,
-        transform: shown ? "translateY(0)" : `translateY(${y}px)`,
-        transition: `opacity .7s cubic-bezier(.22,.61,.36,1) ${delay}ms, transform .7s cubic-bezier(.22,.61,.36,1) ${delay}ms`,
-        willChange: "opacity, transform",
+    <motion.div
+      initial={{ opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{
+        duration: 0.55,
+        delay: delay > 10 ? delay / 1000 : delay,
+        ease: EASE_ENTERPRISE,
       }}
+      className={className}
     >
       {children}
-    </div>
+    </motion.div>
+  );
+}
+
+export function StaggerGroup({
+  children,
+  className = "",
+  stagger = 0.07,
+  delayChildren = 0,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  stagger?: number;
+  delayChildren?: number;
+}) {
+  return (
+    <motion.div
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: "some" }}
+      variants={{
+        hidden: {},
+        visible: {
+          transition: {
+            staggerChildren: stagger,
+            delayChildren,
+          },
+        },
+      }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
+export function StaggerItem({
+  children,
+  className = "",
+  y = 20,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  y?: number;
+}) {
+  return (
+    <motion.div
+      variants={{
+        hidden: { opacity: 0, y },
+        visible: {
+          opacity: 1,
+          y: 0,
+          transition: { duration: 0.55, ease: EASE_ENTERPRISE },
+        },
+      }}
+      className={className}
+    >
+      {children}
+    </motion.div>
   );
 }

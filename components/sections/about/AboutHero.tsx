@@ -25,17 +25,23 @@ export function AboutHero() {
           <Kicker index="About" label="About Thrivera" />
 
           <h1 className="mt-6 text-[2.375rem] font-normal leading-[1.12] tracking-[-0.025em] text-ink sm:text-[3rem] lg:text-[3.75rem]">
+            Digitally Empowering <br/>{" "}
+            <span className="font-bold text-navy-900 underline decoration-accent-500 decoration-[3px] underline-offset-[6px]">
+              India&apos;s Workforce
+            </span>{" "}
+          </h1>
+          {/* <h1 className="mt-6 text-[2.375rem] font-normal leading-[1.12] tracking-[-0.025em] text-ink sm:text-[3rem] lg:text-[3.75rem]">
             Building Compliant, Agile &amp;{" "}
             <span className="font-bold text-navy-900 underline decoration-accent-500 decoration-[3px] underline-offset-[6px]">
               High-Performing
             </span>{" "}
             Workforces
-          </h1>
+          </h1> */}
 
           <p className="mt-6 max-w-2xl text-base leading-[1.6] text-ink-muted md:text-lg">
-            Since 2018, Thrivera has partnered with businesses to build agile,
-            compliant, and high-performing workforces across India — through
-            staffing, payroll, compliance, and digital HR solutions.
+            We leverage technology, automation and innovative workforce solutions to simplify recruitment, 
+            enhance productivity, streamline workforce management and empower Indian businesses with efficient, 
+            connected and future-ready talent ecosystems
           </p>
         </div>
 

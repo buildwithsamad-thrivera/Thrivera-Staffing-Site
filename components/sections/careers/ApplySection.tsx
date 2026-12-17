@@ -1,8 +1,17 @@
 import { Container } from "@/components/ui/Container";
 import { CareerForm } from "./CareerForm";
 import { HowWeHire } from "./HowWeHire";
+import type { SelectedJobOpening } from "./jobUtils";
 
-export function ApplySection() {
+interface ApplySectionProps {
+  selectedJob?: SelectedJobOpening | null;
+  onClearSelectedJob?: () => void;
+}
+
+export function ApplySection({
+  selectedJob = null,
+  onClearSelectedJob,
+}: ApplySectionProps) {
   return (
     <section
       id="apply"
@@ -10,8 +19,11 @@ export function ApplySection() {
     >
       <Container>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-7">
-            <CareerForm />
+          <div id="apply-form" className="scroll-mt-24 lg:col-span-7">
+            <CareerForm
+              selectedJob={selectedJob}
+              onClearSelectedJob={onClearSelectedJob}
+            />
           </div>
           <div className="lg:col-span-5">
             <HowWeHire />

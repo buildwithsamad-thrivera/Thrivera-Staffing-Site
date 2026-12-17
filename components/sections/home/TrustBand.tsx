@@ -1,11 +1,13 @@
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
 import { Marquee } from "@/components/ui/Marquee";
+import { AnimatedStatValue } from "@/components/ui/Counter";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 
 const STATS = [
   { k: "85+", l: "Active Workforce Engagements", sub: "Across India" },
-  { k: "72%", l: "Client Satisfaction Rate", sub: "Renewal & referral" },
-  { k: "96%", l: "Statutory Compliance Score", sub: "PAN-India" },
+  { k: "100%", l: "Client Satisfaction Rate", sub: "Renewal & referral" },
+  { k: "PAN-India", l: "End-to-End Statutory Governance", sub: "Audit-ready delivery" },
 ];
 
 const LOGOS = [
@@ -34,19 +36,22 @@ export function TrustBand() {
       <Container>
         <Kicker label="Trusted Clients & Partners" dark className="mb-10" />
 
-        <div className="grid gap-8 md:grid-cols-3 md:gap-0 md:divide-x md:divide-white/15">
+        <StaggerGroup className="grid gap-8 md:grid-cols-3 md:gap-0 md:divide-x md:divide-white/15">
           {STATS.map((s) => (
-            <div key={s.l} className="md:px-10 md:first:pl-0 md:last:pr-0">
+            <StaggerItem
+              key={s.l}
+              className="md:px-10 md:first:pl-0 md:last:pr-0"
+            >
               <p className="tabular text-5xl font-light leading-none tracking-tight text-white md:text-[3.75rem]">
-                {s.k}
+                <AnimatedStatValue value={s.k} />
               </p>
               <p className="mt-4 text-base font-semibold text-white">{s.l}</p>
               <p className="mt-1 text-xs uppercase tracking-[0.1em] text-white/55">
                 {s.sub}
               </p>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGroup>
 
         <div className="mt-14 border-t border-white/10 pt-8">
           <p className="kicker mb-4 text-center text-[11px] text-white/50">

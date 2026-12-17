@@ -44,7 +44,7 @@ export const SERVICES: Service[] = [
     ],
     outcomes: [
       { k: "48h", v: "Kick-off to first shortlist" },
-      { k: "100%", v: "Statutory compliance" },
+      { k: "Audit-Ready", v: "Statutory governance" },
       { k: "PAN", v: "India delivery" },
     ],
     process: [
@@ -119,7 +119,7 @@ export const SERVICES: Service[] = [
       "Regulatory updates, audit, and inspection support",
     ],
     outcomes: [
-      { k: "100%", v: "Statutory compliance" },
+      { k: "Audit-Ready", v: "Statutory governance" },
       { k: "On-time", v: "Every payroll cycle" },
       { k: "PAN", v: "India coverage" },
     ],
@@ -235,7 +235,7 @@ export const SERVICES: Service[] = [
     outcomes: [
       { k: "Single", v: "Accountable partner" },
       { k: "SLA", v: "Based delivery" },
-      { k: "100%", v: "Statutory compliance" },
+      { k: "Audit-Ready", v: "Statutory governance" },
     ],
     process: [
       { n: "01", t: "Scope",    d: "Define workforce scope, sites, and delivery expectations." },
@@ -271,7 +271,7 @@ export const SERVICES: Service[] = [
       "Quarterly compliance status reporting",
     ],
     outcomes: [
-      { k: "100%", v: "Statutory compliance" },
+      { k: "Audit-Ready", v: "Statutory governance" },
       { k: "Quarterly", v: "Risk audits" },
       { k: "PAN", v: "India coverage" },
     ],

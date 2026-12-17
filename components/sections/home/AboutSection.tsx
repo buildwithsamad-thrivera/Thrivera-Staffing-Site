@@ -3,6 +3,7 @@ import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 
 const PILLARS = [
   {
@@ -28,7 +29,7 @@ export function AboutSection() {
       <Container>
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
           {/* Left — Layered Dual-Photo Editorial Showcase */}
-          <div className="lg:col-span-6">
+          <Reveal className="lg:col-span-6">
             <div className="relative mx-auto max-w-lg pb-12 pr-4 sm:pr-10 lg:max-w-none">
               <div className="absolute -left-3 -top-3 bottom-16 right-12 rounded-[28px] bg-surface-warm" />
 
@@ -70,15 +71,15 @@ export function AboutSection() {
                   </span>
                   <div>
                     <p className="kicker text-[10px] text-ink-muted">Since 2018</p>
-                    <p className="text-xs font-bold text-navy-900">100% Compliant</p>
+                    <p className="text-xs font-bold text-navy-900">Audit-Ready Compliance</p>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right — Editorial Narrative & Structured Pillars */}
-          <div className="lg:col-span-6">
+          <Reveal delay={80} className="lg:col-span-6">
             <Kicker index="01" label="About Thrivera" />
 
             <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
@@ -129,7 +130,7 @@ export function AboutSection() {
                 <Icon.ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Button>
             </div>
-          </div>
+          </Reveal>
         </div>
       </Container>
     </section>

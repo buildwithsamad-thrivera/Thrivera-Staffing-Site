@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 
 export type AccordionItem = {
   q: string;
@@ -35,10 +36,12 @@ export function Accordion({
                   {item.q}
                 </span>
               </span>
-              <span
-                className={`mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-all duration-200 ${
+              <motion.span
+                animate={{ rotate: isOpen ? 45 : 0 }}
+                transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                className={`mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-colors duration-200 ${
                   isOpen
-                    ? "rotate-45 border-navy-900 bg-navy-900 text-white"
+                    ? "border-navy-900 bg-navy-900 text-white"
                     : "border-border-default bg-surface-subtle text-ink-muted"
                 }`}
               >
@@ -52,18 +55,25 @@ export function Accordion({
                 >
                   <path d="M12 5v14M5 12h14" />
                 </svg>
-              </span>
+              </motion.span>
             </button>
-            <div
-              className="grid transition-[grid-template-rows] duration-300 ease-[cubic-bezier(0.4,0,0.2,1)]"
-              style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
-            >
-              <div className="overflow-hidden">
-                <p className="pb-6 pl-9 pr-4 text-sm leading-relaxed text-ink-muted md:text-[15px]">
-                  {item.a}
-                </p>
-              </div>
-            </div>
+
+            <AnimatePresence initial={false}>
+              {isOpen && (
+                <motion.div
+                  key="content"
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                  className="overflow-hidden"
+                >
+                  <p className="pb-6 pl-9 pr-4 text-sm leading-relaxed text-ink-muted md:text-[15px]">
+                    {item.a}
+                  </p>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
         );
       })}

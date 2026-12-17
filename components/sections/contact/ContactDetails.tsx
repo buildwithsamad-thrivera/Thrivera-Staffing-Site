@@ -1,27 +1,30 @@
 import { Icon } from "@/components/icons";
 import { Kicker } from "@/components/ui/Kicker";
+import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
 
 const CHANNELS = [
   {
     icon: Icon.Smartphone,
     label: "Call us",
-    value: "+91 0124 5180939",
-    href: "tel:+9101245180939",
-    sub: "Mon–Sat · 9:30 am – 7:00 pm IST",
+    value: HQ_ADDRESS.phoneDisplay,
+    href: HQ_ADDRESS.phoneHref,
+    sub: HQ_ADDRESS.hours,
   },
   {
     icon: Icon.Mail,
     label: "Email us",
-    value: "info@thrivera.in",
-    href: "mailto:info@thrivera.in",
+    value: HQ_ADDRESS.email,
+    href: `mailto:${HQ_ADDRESS.email}`,
     sub: "We respond within 48 hours",
   },
   {
     icon: Icon.MessageCircle,
     label: "WhatsApp",
-    value: "Chat with our team",
-    href: "https://wa.me/9101245180939",
-    sub: "Quick questions, immediate reply",
+    value: WHATSAPP_DISPLAY,
+    href: getWhatsAppUrl(
+      "Hi Thrivera team, I have a quick workforce / staffing inquiry."
+    ),
+    sub: "Chat with our team · immediate reply",
   },
 ];
 

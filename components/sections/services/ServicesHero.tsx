@@ -6,7 +6,7 @@ import { Kicker } from "@/components/ui/Kicker";
 
 const PILLARS = [
   { icon: Icon.Globe, text: "PAN-India delivery" },
-  { icon: Icon.Shield, text: "100% statutory compliance" },
+  { icon: Icon.Shield, text: "Audit-ready compliance" },
   { icon: Icon.Smartphone, text: "Technology-led operations" },
 ];
 

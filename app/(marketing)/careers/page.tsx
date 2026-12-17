@@ -1,12 +1,25 @@
 import type { Metadata } from "next";
 import { CareerHero } from "@/components/sections/careers/CareerHero";
 import { CareerPillars } from "@/components/sections/careers/CareerPillars";
-import { ApplySection } from "@/components/sections/careers/ApplySection";
+import { CareersWorkspace } from "@/components/sections/careers/CareersWorkspace";
 
 export const metadata: Metadata = {
-  title: "Career",
+  title: "Careers",
   description:
-    "Grow your career with Thrivera — a people-first organization offering a collaborative work environment, continuous learning opportunities, and exposure to diverse industries.",
+    "Explore open roles and grow your career with Thrivera Staffing Services — a people-first organization offering collaborative teams, continuous learning, and pan-India exposure.",
+  alternates: { canonical: "/careers" },
+  openGraph: {
+    title: "Careers | Thrivera Staffing Services",
+    description:
+      "Browse open positions and apply online to join Thrivera's recruitment, payroll, compliance, and client delivery teams.",
+    url: "/careers",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Careers | Thrivera Staffing Services",
+    description:
+      "Browse open positions and apply online to join Thrivera's recruitment, payroll, compliance, and client delivery teams.",
+  },
 };
 
 export default function CareersPage() {
@@ -14,7 +27,7 @@ export default function CareersPage() {
     <>
       <CareerHero />
       <CareerPillars />
-      <ApplySection />
+      <CareersWorkspace />
     </>
   );
 }

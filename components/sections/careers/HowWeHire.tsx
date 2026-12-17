@@ -31,7 +31,7 @@ const STEPS = [
 export function HowWeHire() {
   return (
     <div>
-      <Kicker index="03" label="How We Hire" />
+      <Kicker index="04" label="How We Hire" />
       <h2 className="mt-5 text-2xl font-normal leading-tight tracking-tight text-ink md:text-3xl">
         A simple,{" "}
         <span className="font-semibold text-navy-900">transparent process.</span>
