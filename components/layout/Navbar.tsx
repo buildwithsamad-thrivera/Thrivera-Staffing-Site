@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Icon } from "@/components/icons";
 import { Button } from "@/components/ui/Button";
 import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
-import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
+import { getWhatsAppUrl, HQ_ADDRESS } from "@/lib/config/site";
 import { SERVICES as SERVICE_LIST } from "@/lib/services";
 
 const NAV = [
@@ -60,7 +60,7 @@ export function Navbar() {
               className="flex items-center gap-1.5 transition-colors hover:text-white"
             >
               <Icon.MessageCircle className="h-3.5 w-3.5 text-emerald-400" />
-              {WHATSAPP_DISPLAY}
+              WhatsApp Us
             </a>
             <a
               href={`mailto:${HQ_ADDRESS.email}`}
@@ -72,7 +72,7 @@ export function Navbar() {
           </div>
           <div className="flex items-center gap-2 font-medium text-accent-300">
             <Icon.Shield className="h-3.5 w-3.5" />
-            <span>Audit-Ready Compliance</span>
+            <span>PAN-India Workforce Delivery</span>
           </div>
         </div>
       </div>
@@ -334,7 +334,7 @@ export function Navbar() {
                   className="inline-flex w-full items-center justify-center gap-2 rounded-[2px] border border-border-default bg-white px-4 py-2.5 text-xs font-semibold text-ink transition-colors hover:border-navy-900"
                 >
                   <Icon.MessageCircle className="h-4 w-4 text-emerald-600" />
-                  WhatsApp {WHATSAPP_DISPLAY}
+                  Chat on WhatsApp
                 </a>
                 <Button
                   href="/contact"

@@ -48,11 +48,11 @@ const INITIAL: FormState = {
 const SERVICES = [
   "Workforce Staffing Solutions",
   "Permanent Hiring Solutions",
-  "Payroll & Statutory Compliance",
+  "Payroll & Statutory Support",
   "RPO & Workforce Outsourcing",
   "Digital HR Solutions",
   "Workforce Outsourcing",
-  "Compliance Advisory & Labour Law Support",
+  "Statutory Advisory & Labour Law Support",
   "Multiple services / Not sure",
 ];
 
@@ -498,7 +498,7 @@ export function ContactForm() {
             rows={5}
             value={form.message}
             onChange={(e) => update("message", e.target.value)}
-            placeholder="Tell us about your hiring volume, locations, current setup, or specific compliance need…"
+            placeholder="Tell us about your hiring volume, locations, current setup, or specific workforce support need…"
             aria-invalid={!!errors.message}
             aria-describedby={errors.message ? "contact-message-error" : undefined}
             className={`mt-2 w-full resize-y rounded-[5px] border bg-white px-4 py-3 text-sm leading-relaxed text-ink placeholder:text-ink-subtle focus:outline-none focus:ring-2 focus:ring-teal-700/20 ${

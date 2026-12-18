@@ -6,7 +6,7 @@ import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 const TESTIMONIALS = [
   {
     quote:
-      "Thrivera helped us scale our workforce across multiple locations while ensuring complete statutory compliance. Their structured approach and responsiveness made them a dependable long-term partner.",
+      "Thrivera helped us scale our workforce across multiple locations with structured payroll and statutory documentation support. Their organized approach and responsiveness made them a dependable long-term partner.",
     name: "HR Head",
     role: "National Logistics Company",
     avatar: "/images/client-1.jpg",

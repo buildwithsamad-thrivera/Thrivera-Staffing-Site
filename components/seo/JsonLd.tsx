@@ -66,8 +66,8 @@ export function buildOrganizationJsonLd() {
       {
         "@type": "ContactPoint",
         contactType: "customer support",
-        telephone: siteConfig.whatsappDisplay,
-        url: `https://wa.me/${siteConfig.whatsappDigits}`,
+        telephone: siteConfig.hq.phoneDisplay,
+        email: siteConfig.hq.email,
         areaServed: "IN",
         availableLanguage: ["English", "Hindi"],
       },

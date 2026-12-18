@@ -6,8 +6,8 @@ import { StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 
 const STATS = [
   { k: "85+", l: "Active Workforce Engagements", sub: "Across India" },
-  { k: "100%", l: "Client Satisfaction Rate", sub: "Renewal & referral" },
-  { k: "PAN-India", l: "End-to-End Statutory Governance", sub: "Audit-ready delivery" },
+  { k: "Since 2018", l: "Enterprise Delivery Track Record", sub: "Renewal & referral" },
+  { k: "PAN-India", l: "Structured Workforce Operations", sub: "Dedicated account governance" },
 ];
 
 const LOGOS = [

@@ -32,7 +32,7 @@ export function ContactHero() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-[1.6] text-ink-muted md:text-lg">
-            Tell us about your hiring, payroll, or compliance challenge. We&apos;ll
+            Tell us about your hiring, payroll, or workforce operations challenge. We&apos;ll
             respond within 48 hours with a clear, no-obligation proposal from a
             senior member of our team.
           </p>

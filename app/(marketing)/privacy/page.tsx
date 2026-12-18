@@ -36,7 +36,7 @@ const SECTIONS = [
     n: "02",
     title: "Purpose of Processing",
     body: [
-      "Corporate inquiry details are processed strictly to evaluate your staffing, payroll, or compliance requirements, assign a specialist from our Gurugram headquarters or regional delivery team, and respond with a tailored proposal.",
+      "Corporate inquiry details are processed strictly to evaluate your staffing, payroll, or workforce support requirements, assign a specialist from our Gurugram headquarters or regional delivery team, and respond with a tailored proposal.",
       "Candidate profiles and resumes are reviewed exclusively for evaluating suitability against active and upcoming opportunities at Thrivera or client mandates, scheduling interviews, and maintaining lawful recruitment records.",
     ],
   },
@@ -52,14 +52,14 @@ const SECTIONS = [
     n: "04",
     title: "Data Retention & Non-Sharing Commitment",
     body: [
-      "We do not sell, rent, or trade your personal or business contact details to third-party marketers or lead brokers. Information is retained only for as long as necessary to fulfill the stated purpose, comply with statutory obligations, or honor your active relationship with Thrivera.",
+      "We do not sell, rent, or trade your personal or business contact details to third-party marketers or lead brokers. Information is retained only for as long as necessary to fulfill the stated purpose, meet applicable Indian laws and data protection standards, or honor your active relationship with Thrivera.",
     ],
   },
   {
     n: "05",
     title: "Your Rights Under the DPDP Act, 2023",
     body: [
-      "Under India's Digital Personal Data Protection (DPDP) Act, 2023, you have the right to request access to the personal data you have shared with us, seek correction or updating of inaccurate details, withdraw consent for future communication, or request erasure of your records (subject to statutory retention requirements).",
+      "Under India's Digital Personal Data Protection (DPDP) Act, 2023, you have the right to request access to the personal data you have shared with us, seek correction or updating of inaccurate details, withdraw consent for future communication, or request erasure of your records (subject to applicable Indian laws and data protection standards).",
     ],
   },
   {

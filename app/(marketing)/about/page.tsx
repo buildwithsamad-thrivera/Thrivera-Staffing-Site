@@ -7,19 +7,19 @@ import { HomeCTA } from "@/components/sections/home/HomeCTA";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, compliant, and technology-led workforces.",
+    "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, accountable, and technology-led workforces.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Us | Thrivera Staffing Services",
     description:
-      "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, compliant workforces.",
+      "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, accountable workforces.",
     url: "/about",
   },
   twitter: {
     card: "summary_large_image",
     title: "About Us | Thrivera Staffing Services",
     description:
-      "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, compliant workforces.",
+      "Founded in 2018 and headquartered in Gurugram with PAN-India delivery, Thrivera partners with enterprises to build agile, accountable workforces.",
   },
 };
 

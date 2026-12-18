@@ -6,19 +6,19 @@ import { HomeCTA } from "@/components/sections/home/HomeCTA";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore Thrivera's end-to-end workforce solutions: contract staffing, permanent hiring, payroll & statutory compliance, RPO, digital HRMS, and labour law advisory.",
+    "Explore Thrivera's end-to-end workforce solutions: contract staffing, permanent hiring, payroll & statutory support, RPO, digital HRMS, and labour law advisory.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Services | Thrivera Staffing Services",
     description:
-      "End-to-end workforce staffing, permanent hiring, payroll & statutory compliance, RPO, digital HRMS, and labour law advisory across India.",
+      "End-to-end workforce staffing, permanent hiring, payroll & statutory support, RPO, digital HRMS, and labour law advisory across India.",
     url: "/services",
   },
   twitter: {
     card: "summary_large_image",
     title: "Services | Thrivera Staffing Services",
     description:
-      "End-to-end workforce staffing, permanent hiring, payroll & statutory compliance, RPO, digital HRMS, and labour law advisory across India.",
+      "End-to-end workforce staffing, permanent hiring, payroll & statutory support, RPO, digital HRMS, and labour law advisory across India.",
   },
 };
 

@@ -6,15 +6,15 @@ export type FaqItem = {
 export const HOME_FAQS: FaqItem[] = [
   {
     q: "What workforce solutions does Thrivera provide?",
-    a: "Thrivera offers end-to-end workforce solutions including Staffing Solutions, Permanent Hiring, Payroll & Statutory Compliance, RPO & Workforce Outsourcing, and Digital HR Solutions — designed to support your full workforce lifecycle across India.",
+    a: "Thrivera offers end-to-end workforce solutions including Staffing Solutions, Permanent Hiring, Payroll & Statutory Support, RPO & Workforce Outsourcing, and Digital HR Solutions — designed to support your full workforce lifecycle across India.",
   },
   {
     q: "Do you provide PAN-India staffing support?",
-    a: "Yes. We support workforce deployment across multiple states and cities in India, backed by our centralized compliance framework and regional recruiting teams. All engagements are managed centrally to ensure consistency, compliance, and quality across locations.",
+    a: "Yes. We support workforce deployment across multiple states and cities in India, backed by our centralized operations framework and regional recruiting teams. All engagements are managed centrally to support consistency, documentation coordination, and service quality across locations.",
   },
   {
-    q: "How do you ensure statutory and labor law compliance?",
-    a: "We operate a centralized compliance department supported by a panel of legal advisors. All engagements cover CLRA, EPF, ESIC, Minimum Wages, Bonus, and Payment of Wages, with monthly internal audits and quarterly independent risk reviews.",
+    q: "How do you support statutory and labour law processes?",
+    a: "We operate a centralized statutory support desk that coordinates with your internal HR and legal teams. We facilitate documentation and filing inputs covering CLRA, EPF, ESIC, Minimum Wages, Bonus, and Payment of Wages, supported by periodic internal reviews.",
   },
   {
     q: "Can Thrivera manage bulk or seasonal workforce requirements?",
@@ -22,7 +22,7 @@ export const HOME_FAQS: FaqItem[] = [
   },
   {
     q: "Do you offer technology-driven HR solutions?",
-    a: "Yes, we provide digital onboarding and in-house HRMS solutions to manage attendance, payroll, compliance, and employee lifecycle with better visibility and control.",
+    a: "Yes, we provide digital onboarding and in-house HRMS solutions to manage attendance, payroll inputs, documentation records, and employee lifecycle with better visibility and control.",
   },
   {
     q: "How can we get started with Thrivera?",

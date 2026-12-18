@@ -13,22 +13,22 @@ import { HOME_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
   title: {
-    absolute: `${siteConfig.name} — Enterprise Workforce & Compliance Partner`,
+    absolute: `${siteConfig.name} — Enterprise Workforce Solutions Partner`,
   },
   description:
-    "PAN-India workforce staffing, permanent hiring, payroll management, RPO, and audit-ready statutory governance for Indian and MNC enterprises since 2018.",
+    "PAN-India workforce staffing, permanent hiring, payroll operations, RPO, and HR governance support for Indian and MNC enterprises since 2018.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: `${siteConfig.name} — Enterprise Workforce & Compliance Partner`,
+    title: `${siteConfig.name} — Enterprise Workforce Solutions Partner`,
     description:
-      "PAN-India workforce staffing, permanent hiring, payroll management, RPO, and audit-ready statutory governance for Indian and MNC enterprises since 2018.",
+      "PAN-India workforce staffing, permanent hiring, payroll operations, RPO, and HR governance support for Indian and MNC enterprises since 2018.",
     url: "/",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Enterprise Workforce & Compliance Partner`,
+    title: `${siteConfig.name} — Enterprise Workforce Solutions Partner`,
     description:
-      "PAN-India workforce staffing, permanent hiring, payroll management, RPO, and audit-ready statutory governance for Indian and MNC enterprises since 2018.",
+      "PAN-India workforce staffing, permanent hiring, payroll operations, RPO, and HR governance support for Indian and MNC enterprises since 2018.",
   },
 };
 

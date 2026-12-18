@@ -627,7 +627,7 @@ export function CareerForm({
               type="text"
               value={form.preferred_role}
               onChange={(e) => update("preferred_role", e.target.value)}
-              placeholder="e.g. Talent Acquisition, Payroll Operations, Compliance"
+              placeholder="e.g. Talent Acquisition, Payroll Operations, HR Support"
               aria-invalid={!!errors.preferred_role}
               aria-describedby={
                 errors.preferred_role ? "career-preferred-role-error" : undefined

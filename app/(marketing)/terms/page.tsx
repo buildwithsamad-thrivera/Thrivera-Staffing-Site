@@ -35,14 +35,14 @@ const CLAUSES = [
     n: "02",
     title: "Informational Purpose & Service Proposals",
     body: [
-      "Content published on this Website—including service descriptions, turnaround benchmarks, and compliance overviews—is provided for general informational purposes. Commercial engagements, SLAs, fee structures, and statutory responsibilities are governed exclusively by formal Master Services Agreements (MSAs) executed between Thrivera and its clients.",
+      "Content published on this Website—including service descriptions, turnaround benchmarks, and statutory support overviews—is provided for general informational purposes. Commercial engagements, SLAs, fee structures, and statutory responsibilities under applicable Indian laws are governed exclusively by formal Master Services Agreements (MSAs) executed between Thrivera and its clients.",
     ],
   },
   {
     n: "03",
     title: "Candidate Submissions & Accuracy",
     body: [
-      "Candidates submitting applications through our Careers portal confirm that the personal details, employment history, and resume documents provided are accurate and truthful. Submitting an application does not guarantee an interview or offer of employment.",
+      "Candidates submitting applications through our Careers portal confirm that the personal details, employment history, and resume documents provided are accurate and truthful. Submitting an application does not constitute an assurance or commitment of an interview or offer of employment.",
     ],
   },
   {

@@ -5,7 +5,7 @@ export const NAV_LINKS = [
   { href: "#process",    label: "Process" },
   { href: "#industries", label: "Industries" },
   { href: "#payroll",    label: "Payroll" },
-  { href: "#compliance", label: "Compliance" },
+  { href: "#governance", label: "Governance" },
   { href: "#why-us",     label: "Why Us" },
 ];
 
@@ -19,15 +19,15 @@ export const TRUST_LOGOS = [
 export const STATS = [
   { value: 14, suffix: "+",  label: "Years of Excellence" },
   { value: 500, suffix: "+", label: "Enterprise Clients" },
-  { value: 100, suffix: "%", label: "Statutory Compliance" },
+  { value: 85, suffix: "+",  label: "Enterprise Engagements" },
   { value: 24, suffix: "/7", label: "Senior Support" },
 ];
 
 export const SERVICES = [
   { icon: Icon.Users,      title: "Recruitment Solutions",   desc: "End-to-end recruitment for large enterprises, SMBs, channel partners, B2C and retail — delivering qualified leads and sales closure across sectors.", tag: "Talent" },
-  { icon: Icon.Briefcase,  title: "Staffing & Payroll",      desc: "Managed staffing programs with end-to-end statutory governance, payroll processing, statutory dues, and full & final settlements within TAT.", tag: "Managed" },
+  { icon: Icon.Briefcase,  title: "Staffing & Payroll",      desc: "Managed staffing programs with structured operational governance, payroll processing, statutory documentation support, and full & final settlements within TAT.", tag: "Managed" },
   { icon: Icon.Target,     title: "Sales & Marketing",       desc: "Field sales, tele-services, trade marketing, channel activation, BTL events, and retail audits to drive measurable business growth.", tag: "Growth" },
-  { icon: Icon.FileCheck,  title: "Payroll & Compliance",    desc: "Robust legal framework with a centralized compliance department. Online pay slips, Form 16, and timely statutory reporting.", tag: "Trust" },
+  { icon: Icon.FileCheck,  title: "Payroll & Support",       desc: "Structured operational framework with a centralized support department. Online pay slips, Form 16, and timely statutory filing coordination.", tag: "Trust" },
   { icon: Icon.Smartphone, title: "Digital Onboarding",      desc: "Paperless, OTP-verified onboarding with Aadhaar/PAN validation, UAN-linked document upload, and auto-mailer offer letters.", tag: "Digital" },
   { icon: Icon.Headphones, title: "24×7 Helpdesk",           desc: "Web, telephonic, and email helpdesk plus a senior management escalation channel — accessible round the clock for every client.", tag: "Support" },
 ];
@@ -37,7 +37,7 @@ export const WHY_DIFFERENT = [
   { icon: Icon.Scale,     title: "Transparent & Flexible",   desc: "Flexible rates with complete transparency — built to earn long-term trust." },
   { icon: Icon.Target,    title: "Resolution & Result Driven", desc: "We understand manpower deeply and resolve issues with focused execution." },
   { icon: Icon.Gauge,     title: "Technology & Innovation",  desc: "A dedicated IT team building customised partner solutions." },
-  { icon: Icon.Shield,    title: "Legal & Compliant",        desc: "Standard practices, fully compliant, with PAN-India statutory coverage." },
+  { icon: Icon.Shield,    title: "Structured Governance",   desc: "Standardized processes and documentation support across PAN-India engagements." },
   { icon: Icon.Zap,       title: "Speed You Can Rely On",    desc: "Executive mandates closed in as fast as 3 working days." },
 ];
 
@@ -56,9 +56,9 @@ export const TIMELINES = [
 export const PAYROLL_HIGHLIGHTS = [
   { icon: Icon.Layout,     title: "ESS / HRSS Portal",     desc: "True SaaS-based online portal for Employee (ESS) and Client (CSS) self-services." },
   { icon: Icon.Smartphone, title: "Mobile App",            desc: "Native mobile app with workflow tool for input capture from any location." },
-  { icon: Icon.FileCheck,  title: "Online Compliance",     desc: "Digital submission of investment declarations, reimbursements, HRA and other income." },
+  { icon: Icon.FileCheck,  title: "Online Declarations",   desc: "Digital submission of investment declarations, reimbursements, HRA and other income." },
   { icon: Icon.CreditCard, title: "Payroll Processing",    desc: "CTC reimbursement, PF capping to minimise cost, and full & final settlements." },
-  { icon: Icon.FileText,   title: "Statutory Filing",      desc: "TDS, PF (ECR), P. Tax, ESIC (Crystal), LWF and minimum wages reporting." },
+  { icon: Icon.FileText,   title: "Statutory Filing Support", desc: "TDS, PF (ECR), P. Tax, ESIC (Crystal), LWF and minimum wages reporting coordination." },
   { icon: Icon.Headphones, title: "Helpdesk & Audit",      desc: "Web, telephonic and email helpdesk with full audit and inspection support." },
 ];
 
@@ -72,8 +72,8 @@ export const COMPLIANCE_ACTS = [
 ];
 
 export const COMPLIANCE_OUTCOMES = [
-  { icon: Icon.Shield,     text: "Audit-Ready Compliance" },
-  { icon: Icon.TrendingUp, text: "Reduced Risk Exposure" },
+  { icon: Icon.Shield,     text: "Structured Documentation" },
+  { icon: Icon.TrendingUp, text: "Process Transparency" },
   { icon: Icon.FileCheck,  text: "Timely Updates & Reporting" },
   { icon: Icon.Users,      text: "Stronger Governance" },
 ];
@@ -89,15 +89,15 @@ export const STAFFING_VALUE = [
 ];
 
 export const END_TO_END_STAFFING = [
-  "Recruitment", "On-boarding & Induction", "Statutory Compliances",
+  "Recruitment", "On-boarding & Induction", "Statutory Documentation",
   "Attendance & Payroll", "Salary Remittance",
   "Reimbursement & Incentive Payout", "Exit Management",
 ];
 
 export const DIGITAL_FEATURES = [
-  { icon: Icon.Shield,     title: "100% Digital Assistance",    desc: "End-to-end digital support through self-service portal." },
-  { icon: Icon.Clock,      title: "Accurate & Timely Processing", desc: "Defined-date salary with audit-ready accuracy and compliance." },
-  { icon: Icon.FileText,   title: "Documents at Fingertips",    desc: "Salary slips, Form-16, joining letters, all compliance docs." },
+  { icon: Icon.Shield,     title: "End-to-End Digital Assistance", desc: "Digital support throughout the employee lifecycle via self-service portal." },
+  { icon: Icon.Clock,      title: "Accurate & Timely Processing", desc: "Defined-date salary processing with structured accuracy and documentation." },
+  { icon: Icon.FileText,   title: "Documents at Fingertips",    desc: "Salary slips, Form-16, joining letters, and statutory record docs." },
   { icon: Icon.CreditCard, title: "ESIC Medical Card",          desc: "ESIC medical card available directly on the employee portal." },
   { icon: Icon.Smartphone, title: "Automated Communication",    desc: "Offer and appointment letters via auto-mailer." },
   { icon: Icon.Headphones, title: "24×7 Accessible Support",    desc: "Senior management team on hand around the clock." },
@@ -119,7 +119,7 @@ export const GOVERNANCE = [
 ];
 
 export const BACKEND_TEAM = [
-  { icon: Icon.Shield,     title: "Compliance", desc: "Statutory compliance & regulatory adherence" },
+  { icon: Icon.Shield,     title: "Documentation", desc: "Statutory record coordination & support" },
   { icon: Icon.CreditCard, title: "Payroll",    desc: "Accurate & timely payroll processing" },
   { icon: Icon.Headphones, title: "Helpdesk",   desc: "Timely support & query resolution" },
   { icon: Icon.Layout,     title: "Technology", desc: "Robust systems & digital innovation" },
@@ -131,13 +131,13 @@ export const CLIENT_STRUCTURE = ["Associate", "Branch Manager", "Regional Head",
 
 export const TESTIMONIALS = [
   { quote: "Thrivera transformed our pan-India field-force operations. Their 1:3 sourcing ratio and TAT discipline are unmatched.", name: "Operations Director", company: "Leading HVAC Brand" },
-  { quote: "Audit-ready statutory compliance with zero escalations. The ESS portal alone saved our HR team hundreds of hours.", name: "Head of HR", company: "FMCG Major" },
+  { quote: "Structured statutory documentation support with zero escalations. The ESS portal alone saved our HR team hundreds of hours.", name: "Head of HR", company: "FMCG Major" },
   { quote: "From hiring to payroll to F&F — a single accountable partner. Extremely rare in the staffing industry.", name: "VP Sales", company: "Telecom Enterprise" },
 ];
 
 export const FAQS = [
   { q: "What is Thrivera's typical turnaround time for executive mandates?", a: "For executive roles, we deliver 5–10 resources in 3–5 working days, 10–50 resources in 5–7 working days, and 50+ resources in 7–10 working days — subject to role complexity." },
-  { q: "How do you ensure statutory compliance across states?", a: "We operate a centralized compliance department supported by a panel of legal advisors and quarterly risk audits. All applicable central and state acts are covered — CLRA, EPF, ESIC, Minimum Wages, Bonus, and more." },
+  { q: "How do you support statutory documentation across states?", a: "We operate a centralized statutory support desk that coordinates with your internal HR and legal teams alongside periodic internal reviews. Documentation and filing inputs cover applicable central and state acts — CLRA, EPF, ESIC, Minimum Wages, Bonus, and more." },
   { q: "Is your onboarding process fully digital?", a: "Yes. Our E-Onboarding is OTP-verified through the UAN-registered mobile number, supports Aadhaar & PAN validation, and issues offer and appointment letters through an automated mailer." },
   { q: "Do you provide employee self-service tools?", a: "Absolutely. Every associate gets access to a SaaS-based ESS/HRSS portal plus a native mobile app for salary slips, Form-16, attendance, reimbursements, and leave management." },
   { q: "What industries do you serve?", a: "We serve Technology & Durables, FMCG, Home Appliances & HVAC, Automotive & Mobility, Telecom & Digital Services, and IT & Electronics — with credentials across Indian and MNC clients." },

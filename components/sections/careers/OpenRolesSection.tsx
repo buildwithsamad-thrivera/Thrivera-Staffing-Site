@@ -701,7 +701,7 @@ export function OpenRolesSection({
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-ink-muted">
                   Our talent team hires year-round across recruitment, payroll,
-                  compliance, and enterprise client delivery. Share your resume in
+                  HR operations, and enterprise client delivery. Share your resume in
                   the application form below and we&apos;ll reach out when a role
                   matches your profile.
                 </p>

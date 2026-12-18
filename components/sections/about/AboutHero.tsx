@@ -31,7 +31,7 @@ export function AboutHero() {
             </span>{" "}
           </h1>
           {/* <h1 className="mt-6 text-[2.375rem] font-normal leading-[1.12] tracking-[-0.025em] text-ink sm:text-[3rem] lg:text-[3.75rem]">
-            Building Compliant, Agile &amp;{" "}
+            Building Accountable, Agile &amp;{" "}
             <span className="font-bold text-navy-900 underline decoration-accent-500 decoration-[3px] underline-offset-[6px]">
               High-Performing
             </span>{" "}

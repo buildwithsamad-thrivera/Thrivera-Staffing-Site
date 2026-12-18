@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Kicker } from "@/components/ui/Kicker";
-import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
+import { getWhatsAppUrl, HQ_ADDRESS } from "@/lib/config/site";
 import { OfficeMapLoader } from "./OfficeMapLoader";
 
 export function OfficeCards() {
@@ -137,7 +137,7 @@ export function OfficeCards() {
                             rel="noopener noreferrer"
                             className="font-semibold text-ink transition-colors hover:text-accent-600"
                           >
-                            {WHATSAPP_DISPLAY}
+                            Chat on WhatsApp
                           </a>
                         </dd>
                       </div>

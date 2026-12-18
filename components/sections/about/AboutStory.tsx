@@ -24,14 +24,14 @@ export function AboutStory() {
               <p>
                 Thrivera is a workforce solutions and HR services company established
                 in 2018, with a clear mission to help organizations build agile,
-                compliant, and high-performing workforces across India.
+                accountable, and high-performing workforces across India.
               </p>
               <p>
                 We partner with businesses to deliver end-to-end workforce solutions
                 including contract and permanent staffing, bulk and project-based
-                hiring, payroll management, statutory compliance, RPO services, and
+                hiring, payroll operations, statutory documentation support, RPO services, and
                 digital HR solutions. Our approach combines deep industry knowledge,
-                strong compliance expertise, and technology-driven processes to
+                structured operational governance, and technology-driven processes to
                 simplify workforce management and enable sustainable growth.
               </p>
               <p>
@@ -52,7 +52,7 @@ export function AboutStory() {
             <blockquote className="mt-10 rounded-[16px] border-l-4 border-accent-500 bg-surface-warm p-6 md:p-8">
               <p className="text-lg font-semibold leading-snug tracking-tight text-ink md:text-xl">
                 We go beyond traditional staffing by acting as a long-term workforce
-                partner, helping businesses scale efficiently, compliantly, and
+                partner, helping businesses scale efficiently, reliably, and
                 confidently.
               </p>
             </blockquote>
@@ -94,7 +94,7 @@ export function AboutStory() {
                       Long-term workforce partner
                     </p>
                     <p className="text-xs text-ink-muted">
-                      Compliant · Agile · Technology-led
+                      Accountable · Agile · Technology-led
                     </p>
                   </div>
                 </div>

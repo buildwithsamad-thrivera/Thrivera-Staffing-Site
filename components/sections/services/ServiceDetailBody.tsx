@@ -65,6 +65,15 @@ export function ServiceDetailBody({ service }: { service: Service }) {
             </div>
           </div>
         </div>
+
+        {service.slug === "compliance-advisory" && (
+          <p className="mt-12 border-t border-border-default pt-6 text-xs leading-relaxed text-ink-muted">
+            <span className="font-semibold text-ink">Scope Note:</span> Advisory and
+            documentation support is provided in coordination with the client&apos;s
+            internal HR and legal teams; final statutory responsibility rests with the
+            principal employer under applicable law and signed agreements.
+          </p>
+        )}
       </Container>
     </section>
   );

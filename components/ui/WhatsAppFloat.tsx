@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { Icon } from "@/components/icons";
-import { getWhatsAppUrl, WHATSAPP_DISPLAY } from "@/lib/config/site";
+import { getWhatsAppUrl } from "@/lib/config/site";
 import { getService } from "@/lib/services";
 
 function buildContextMessage(pathname: string): string {
@@ -55,8 +55,8 @@ export function WhatsAppFloat() {
             className="pointer-events-none hidden rounded-[10px] border border-border-default bg-white px-3.5 py-2 text-right card-shadow-md sm:block"
           >
             <p className="text-xs font-bold text-ink">Chat on WhatsApp</p>
-            <p className="tabular text-[11px] text-ink-muted">
-              {WHATSAPP_DISPLAY}
+            <p className="text-[11px] text-ink-muted">
+              Quick enterprise support
             </p>
           </motion.div>
         )}
@@ -66,7 +66,7 @@ export function WhatsAppFloat() {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Chat on WhatsApp (${WHATSAPP_DISPLAY})`}
+        aria-label="Chat on WhatsApp"
         className="group inline-flex h-12 items-center gap-2.5 rounded-full border border-white/15 bg-navy-900 px-4 text-white card-shadow-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#0b6e4f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-500"
       >
         <span className="relative grid h-7 w-7 place-items-center rounded-full bg-emerald-500 text-white transition-transform duration-200 group-hover:scale-105">

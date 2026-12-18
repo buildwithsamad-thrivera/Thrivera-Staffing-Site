@@ -12,14 +12,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Us | Thrivera Staffing Services",
     description:
-      "Reach Thrivera Staffing Services in Gurugram or pan-India for staffing, permanent hiring, payroll, and statutory compliance inquiries.",
+      "Reach Thrivera Staffing Services in Gurugram or pan-India for staffing, permanent hiring, payroll operations, and statutory documentation inquiries.",
     url: "/contact",
   },
   twitter: {
     card: "summary_large_image",
     title: "Contact Us | Thrivera Staffing Services",
     description:
-      "Reach Thrivera Staffing Services in Gurugram or pan-India for staffing, permanent hiring, payroll, and statutory compliance inquiries.",
+      "Reach Thrivera Staffing Services in Gurugram or pan-India for staffing, permanent hiring, payroll operations, and statutory documentation inquiries.",
   },
 };
 
