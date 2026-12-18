@@ -6,7 +6,7 @@ import { Kicker } from "@/components/ui/Kicker";
 
 const PILLARS = [
   { icon: Icon.Globe, text: "PAN-India delivery" },
-  { icon: Icon.Shield, text: "Audit-ready compliance" },
+  { icon: Icon.Shield, text: "Structured governance" },
   { icon: Icon.Smartphone, text: "Technology-led operations" },
 ];
 
@@ -33,7 +33,7 @@ export function ServicesHero() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-[1.6] text-ink-muted md:text-lg">
-            Thrivera delivers scalable, compliant, and technology-driven workforce
+            Thrivera delivers scalable, accountable, and technology-driven workforce
             solutions that help businesses hire faster, manage better, and grow
             confidently across India.
           </p>

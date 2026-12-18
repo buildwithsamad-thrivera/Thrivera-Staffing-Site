@@ -14,7 +14,7 @@ const SERVICES = [
     image: "/images/service-1.jpg",
     imageAlt: "Agile corporate workforce teams collaborating across a modern enterprise office",
     title: "Workforce Staffing Solutions",
-    desc: "Flexible staffing models designed to meet changing business demands without compromising compliance or productivity.",
+    desc: "Flexible staffing models designed to meet changing business demands with structured processes and high productivity.",
   },
   {
     slug: "permanent-hiring",
@@ -23,16 +23,16 @@ const SERVICES = [
     image: "/images/service-2.jpg",
     imageAlt: "Senior hiring leader interviewing a candidate in a contemporary glass boardroom",
     title: "Permanent Hiring Solutions",
-    desc: "Strategic talent acquisition for long-term roles, ensuring the right cultural and skill fit for sustained business growth.",
+    desc: "Strategic talent acquisition for long-term roles, supporting the right cultural and skill fit for sustained business growth.",
   },
   {
     slug: "payroll-compliance",
-    tag: "Payroll & Compliance",
+    tag: "Payroll & Support",
     icon: Icon.FileCheck,
     image: "/images/service-3.jpg",
-    imageAlt: "Payroll and statutory compliance specialist auditing multi-state workforce records",
-    title: "Payroll & Statutory Compliance",
-    desc: "Accurate, transparent, and fully compliant payroll management supported by strong labor law expertise.",
+    imageAlt: "Payroll and statutory documentation specialist reviewing multi-state workforce records",
+    title: "Payroll & Statutory Support",
+    desc: "Accurate, transparent, and structured payroll management supported by dedicated statutory documentation specialists.",
   },
   {
     slug: "rpo-outsourcing",
@@ -59,7 +59,7 @@ export function ServicesSection() {
                 <span className="font-semibold text-navy-900">workforce &amp; HR solutions.</span>
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted">
-                Thrivera delivers scalable, compliant, and technology-driven workforce solutions
+                Thrivera delivers scalable, accountable, and technology-driven workforce solutions
                 that help businesses hire faster, manage better, and grow confidently across India.
               </p>
             </div>

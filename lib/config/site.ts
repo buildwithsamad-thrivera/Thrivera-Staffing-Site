@@ -29,7 +29,7 @@ export const siteConfig = {
   legalName: "Thrivera Staffing Services Private Limited",
   shortName: "Thrivera",
   description:
-    "PAN-India recruitment, staffing, payroll management and statutory compliance for enterprises. Serving Indian and MNC clients since 2018.",
+    "PAN-India recruitment, staffing, payroll operations, and HR support for enterprises. Serving Indian and MNC clients since 2018.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://thrivera.in").replace(/\/+$/, ""),
   themeColor: "#0c1f4a",
   whatsappDisplay: WHATSAPP_DISPLAY,

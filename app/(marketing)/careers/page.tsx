@@ -11,14 +11,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Careers | Thrivera Staffing Services",
     description:
-      "Browse open positions and apply online to join Thrivera's recruitment, payroll, compliance, and client delivery teams.",
+      "Browse open positions and apply online to join Thrivera's recruitment, payroll operations, HR support, and client delivery teams.",
     url: "/careers",
   },
   twitter: {
     card: "summary_large_image",
     title: "Careers | Thrivera Staffing Services",
     description:
-      "Browse open positions and apply online to join Thrivera's recruitment, payroll, compliance, and client delivery teams.",
+      "Browse open positions and apply online to join Thrivera's recruitment, payroll operations, HR support, and client delivery teams.",
   },
 };
 

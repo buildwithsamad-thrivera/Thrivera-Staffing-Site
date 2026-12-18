@@ -12,14 +12,14 @@ import {
 
 const HERO_PHRASES = [
   "Pan-India Workforce",
-  "Statutory Compliance",
+  "Rapid Talent Deployment",
   "Managed Staffing",
   "Enterprise Talent",
 ];
 
 const HERO_TRUST_STATS = [
   { value: "85+", label: "Enterprise Clients" },
-  { value: "Audit-Ready", label: "Statutory Governance" },
+  { value: "Dedicated Account Teams", label: "Single-Point Enterprise Support" },
   { value: "PAN-India", label: "Delivery & Support" },
 ];
 
@@ -72,9 +72,9 @@ export function Hero() {
 
           <HeroItem>
             <p className="mt-6 max-w-xl text-base leading-[1.65] text-white/85 md:text-lg">
-              Thrivera helps organizations build flexible, compliant, and
-              high-performing teams across India — through staffing, payroll,
-              compliance, and digital HR solutions.
+              Thrivera helps organizations build flexible, accountable, and
+              high-performing teams across India — through staffing, payroll
+              operations, and digital HR solutions.
             </p>
           </HeroItem>
 

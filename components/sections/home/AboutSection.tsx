@@ -7,11 +7,6 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const PILLARS = [
   {
-    icon: Icon.Shield,
-    title: "Compliant",
-    desc: "Centralized compliance, legal panel, quarterly audits.",
-  },
-  {
     icon: Icon.Zap,
     title: "Agile",
     desc: "Flexible staffing models built for scale and speed.",
@@ -20,6 +15,11 @@ const PILLARS = [
     icon: Icon.Smartphone,
     title: "Technology-led",
     desc: "Digital onboarding, in-house HRMS, self-service portals.",
+  },
+  {
+    icon: Icon.Shield,
+    title: "Accountable",
+    desc: "Dedicated account governance, SLA tracking, and senior escalation.",
   },
 ];
 
@@ -54,7 +54,7 @@ export function AboutSection() {
                 <div className="relative aspect-[4/3]">
                   <Image
                     src="/images/about-operations.jpg"
-                    alt="Thrivera digital HR and compliance operations team reviewing client dashboards"
+                    alt="Thrivera digital HR and workforce operations team reviewing client dashboards"
                     fill
                     loading="lazy"
                     sizes="(max-width: 1024px) 55vw, 25vw"
@@ -63,15 +63,15 @@ export function AboutSection() {
                 </div>
               </div>
 
-              {/* Floating compliance credential badge */}
+              {/* Floating credential badge */}
               <div className="absolute -right-1 top-8 rounded-[16px] border border-border-default bg-white px-4 py-3 card-shadow-md sm:right-2">
                 <div className="flex items-center gap-2.5">
                   <span className="grid h-8 w-8 place-items-center rounded-[5px] bg-navy-900 text-white">
                     <Icon.Shield className="h-4 w-4 text-accent-400" />
                   </span>
                   <div>
-                    <p className="kicker text-[10px] text-ink-muted">Since 2018</p>
-                    <p className="text-xs font-bold text-navy-900">Audit-Ready Compliance</p>
+                    <p className="kicker text-[10px] text-ink-muted">Enterprise Delivery</p>
+                    <p className="text-xs font-bold text-navy-900">Since 2018 · Built for Scale</p>
                   </div>
                 </div>
               </div>
@@ -85,7 +85,7 @@ export function AboutSection() {
             <h2 className="mt-5 text-[1.875rem] font-normal leading-[1.2] tracking-[-0.02em] text-ink md:text-[2.5rem]">
               Powering businesses with{" "}
               <span className="font-semibold text-navy-900">
-                agile, compliant &amp; technology-driven
+                agile, accountable &amp; technology-driven
               </span>{" "}
               workforce solutions.
             </h2>
@@ -93,14 +93,14 @@ export function AboutSection() {
             <div className="mt-6 space-y-4 text-base leading-[1.65] text-ink-muted">
               <p>
                 Thrivera is a workforce solutions and HR services company helping organizations
-                build flexible, compliant, and high-performing teams across India. Since 2018,
-                we have partnered with businesses to deliver reliable staffing, payroll, compliance,
-                and digital HR solutions tailored to their operational needs.
+                build flexible, accountable, and high-performing teams across India. Since 2018,
+                we have partnered with businesses to deliver reliable staffing, payroll operations,
+                statutory support, and digital HR solutions tailored to their operational needs.
               </p>
               <p>
-                By combining deep people expertise, robust compliance frameworks, and technology-led
+                By combining deep people expertise, structured governance frameworks, and technology-led
                 platforms, we enable clients to gain better visibility, faster turnaround, and
-                complete control over their workforce lifecycle.
+                clear operational control over their workforce lifecycle.
               </p>
             </div>
 

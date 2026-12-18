@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Thrivera Staffing Services — Enterprise Workforce & Compliance Partner";
+  "Thrivera Staffing Services — Enterprise Workforce Solutions Partner";
 
 export const size = {
   width: 1200,
@@ -160,7 +160,7 @@ export default function OpenGraphImage() {
               color: "#ffffff",
             }}
           >
-            Compliant Workforce Solutions Built for Scale
+            Agile Workforce Solutions Built for Scale
           </div>
           <div
             style={{
@@ -171,8 +171,8 @@ export default function OpenGraphImage() {
               maxWidth: 820,
             }}
           >
-            End-to-end staffing, permanent hiring, payroll management, and
-            statutory compliance for Indian and MNC enterprises.
+            End-to-end staffing, permanent hiring, payroll operations, and
+            workforce support for Indian and MNC enterprises.
           </div>
         </div>
 
@@ -190,7 +190,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>
-            85+ Enterprise Clients · Audit-Ready Compliance · PAN-India Delivery
+            85+ Enterprise Clients · Dedicated Account Teams · PAN-India Delivery
           </span>
           <span
             style={{

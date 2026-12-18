@@ -37,10 +37,10 @@ export function TeamSection() {
           </h2>
           <p className="mt-5 text-base leading-[1.65] text-ink-muted">
             Our leadership team brings together deep industry expertise, strong
-            compliance knowledge, and a shared commitment to delivering reliable
+            operational governance knowledge, and a shared commitment to delivering reliable
             workforce solutions. With hands-on experience across staffing,
             recruitment, payroll, and HR operations, the Thrivera team works
-            collaboratively to help clients build agile, compliant, and
+            collaboratively to help clients build agile, accountable, and
             high-performing workforces.
           </p>
         </div>

@@ -2,15 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
-import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
+import { getWhatsAppUrl, HQ_ADDRESS } from "@/lib/config/site";
 
 const SERVICE_LINKS = [
   { href: "/services/workforce-staffing", label: "Workforce Staffing" },
   { href: "/services/permanent-hiring", label: "Permanent Hiring" },
-  { href: "/services/payroll-compliance", label: "Payroll & Compliance" },
+  { href: "/services/payroll-compliance", label: "Payroll & Statutory Support" },
   { href: "/services/rpo-outsourcing", label: "RPO & Outsourcing" },
   { href: "/services/digital-hr", label: "Digital HR & HRMS" },
-  { href: "/services/compliance-advisory", label: "Compliance Advisory" },
+  { href: "/services/compliance-advisory", label: "Statutory Advisory" },
 ];
 
 const INDUSTRY_LINKS = [
@@ -57,7 +57,7 @@ export function Footer() {
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/65">
               Enterprise workforce solutions since 2018. Recruitment, staffing,
-              payroll, and statutory compliance across India.
+              payroll operations, and HR support across India.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-2.5 text-xs text-white/65">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1.5">
@@ -146,7 +146,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-white"
                 >
-                  {WHATSAPP_DISPLAY}
+                  Chat on WhatsApp
                 </a>
               </li>
               <li className="flex gap-2.5">

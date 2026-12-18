@@ -9,7 +9,7 @@ const PILLARS = [
     icon: Icon.Users,
     label: "Collaborative",
     title: "Collaborative Work Environment",
-    desc: "Work shoulder-to-shoulder with recruiters, compliance experts, payroll specialists, and HR leaders — one team solving one problem together.",
+    desc: "Work shoulder-to-shoulder with recruiters, statutory support specialists, payroll teams, and HR leaders — one team solving one problem together.",
   },
   {
     n: "02",

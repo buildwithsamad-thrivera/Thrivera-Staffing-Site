@@ -15,7 +15,7 @@ const QUICK_LINKS = [
   {
     href: "/services",
     label: "Services",
-    desc: "Workforce staffing, permanent hiring, payroll & compliance.",
+    desc: "Workforce staffing, permanent hiring, payroll & HR operations.",
     icon: Icon.Briefcase,
   },
   {

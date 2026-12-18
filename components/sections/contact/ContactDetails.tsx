@@ -1,6 +1,6 @@
 import { Icon } from "@/components/icons";
 import { Kicker } from "@/components/ui/Kicker";
-import { getWhatsAppUrl, HQ_ADDRESS, WHATSAPP_DISPLAY } from "@/lib/config/site";
+import { getWhatsAppUrl, HQ_ADDRESS } from "@/lib/config/site";
 
 const CHANNELS = [
   {
@@ -20,7 +20,7 @@ const CHANNELS = [
   {
     icon: Icon.MessageCircle,
     label: "WhatsApp",
-    value: WHATSAPP_DISPLAY,
+    value: "Chat on WhatsApp",
     href: getWhatsAppUrl(
       "Hi Thrivera team, I have a quick workforce / staffing inquiry."
     ),

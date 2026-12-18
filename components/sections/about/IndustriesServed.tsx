@@ -31,7 +31,7 @@ export function IndustriesServed() {
           </div>
           <p className="text-sm leading-relaxed text-ink-muted lg:col-span-5 md:text-base">
             From high-volume retail and logistics to regulated BFSI and healthcare —
-            our teams adapt to the compliance, culture, and operational realities of
+            our teams adapt to the regulatory workflows, culture, and operational realities of
             each sector.
           </p>
         </Reveal>

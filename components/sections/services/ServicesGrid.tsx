@@ -9,19 +9,19 @@ const SERVICES = [
     slug: "workforce-staffing",
     icon: Icon.Users,
     title: "Workforce Staffing Solutions",
-    desc: "Flexible staffing models designed to meet changing business demands without compromising compliance or productivity.",
+    desc: "Flexible staffing models designed to meet changing business demands with structured processes and high productivity.",
   },
   {
     slug: "permanent-hiring",
     icon: Icon.UserCheck,
     title: "Permanent Hiring Solutions",
-    desc: "Strategic talent acquisition for long-term roles, ensuring the right cultural and skill fit for sustained business growth.",
+    desc: "Strategic talent acquisition for long-term roles, supporting the right cultural and skill fit for sustained business growth.",
   },
   {
     slug: "payroll-compliance",
     icon: Icon.FileCheck,
-    title: "Payroll & Statutory Compliance",
-    desc: "Accurate, transparent, and fully compliant payroll management supported by strong labor law expertise.",
+    title: "Payroll & Statutory Support",
+    desc: "Accurate, transparent, and structured payroll management supported by dedicated statutory documentation specialists.",
   },
   {
     slug: "rpo-outsourcing",
@@ -46,8 +46,8 @@ const SERVICES = [
 const FEATURED = {
   slug: "compliance-advisory",
   icon: Icon.Scale,
-  title: "Compliance Advisory & Labour Law Support",
-  desc: "Expert advisory and compliance support to minimize risk and ensure regulatory adherence.",
+  title: "Statutory Advisory & Labour Law Support",
+  desc: "Advisory and documentation support to assist your HR and legal teams with regulatory processes.",
 };
 
 export function ServicesGrid() {

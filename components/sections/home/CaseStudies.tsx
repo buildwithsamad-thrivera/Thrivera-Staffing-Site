@@ -12,7 +12,7 @@ const CASES = [
     imageAlt: "Enterprise field and retail workforce deployment briefing across Indian hubs",
     impact: "PAN-India Multi-Site Rollout",
     title: "Corporate Bulk Hiring & Workforce Deployment",
-    desc: "We successfully managed large-scale hiring and deployment for a fast-growing enterprise, ensuring timely onboarding, compliance adherence, and seamless workforce operations across multiple locations.",
+    desc: "We successfully managed large-scale hiring and deployment for a fast-growing enterprise, supporting timely onboarding, documentation coordination, and seamless workforce operations across multiple locations.",
     client: "Enterprise Organization",
     service: "Staffing Solutions",
   },
@@ -29,12 +29,12 @@ const CASES = [
   {
     slug: "payroll-compliance",
     image: "/images/case-3.jpg",
-    imageAlt: "Centralized payroll governance and statutory compliance operations review",
-    impact: "Audit-Ready Governance",
-    title: "Payroll & Statutory Compliance Management",
-    desc: "Implemented end-to-end payroll processing and statutory compliance support, reducing compliance risks and improving payroll accuracy across a distributed workforce.",
+    imageAlt: "Centralized payroll operations and statutory documentation support review",
+    impact: "Structured Governance",
+    title: "Payroll & Statutory Support Management",
+    desc: "Implemented end-to-end payroll processing and statutory documentation support, streamlining operational workflows and improving payroll accuracy across a distributed workforce.",
     client: "PAN-India Operations",
-    service: "Payroll & Compliance Services",
+    service: "Payroll & Statutory Support",
   },
 ];
 
